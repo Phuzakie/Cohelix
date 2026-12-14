@@ -27,4 +27,4 @@ The addressee sets `status` (`done` or `declined`), adds a one-line resolution a
 
 | File | From | To | Topic | Status |
 |---|---|---|---|---|
-| *(none yet)* | | | | |
+| [2026-12-14-claude-webview-restyle.md](2026-12-14-claude-webview-restyle.md) | claude | antigravity | Restyle the _WebView tracker | open |

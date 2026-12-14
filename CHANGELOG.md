@@ -4,6 +4,8 @@ Every framework change, newest first, tagged with agent and lane.
 
 ## 2026-12-14
 
+- [claude] Added `00_Planning/antigravity-intro-prompt.md`, an introduction prompt for Antigravity (lanes, key files, folders 90 to 93, house rules), at Andre's request.
+- [claude] Opened request `93_AI_REQUESTS/2026-12-14-claude-webview-restyle.md` for Antigravity to restyle `_WebView`; added it to the inbox table.
 - [claude] cross-lane (requested): Phase 0 wiring. Root `AGENTS.md` hub, `CLAUDE.md` adapter (imports the hub and always-on rules), `GEMINI.md` adapter (Antigravity lane, minimal pointer). `tools/sync-adapters.ps1` junctions `92_AI_SKILLS/*` into `~/.claude/skills` and `~/.gemini/config/skills`, adds `@C:/Development/Framework/CLAUDE.md` to `~/.claude/CLAUDE.md`, and generates `~/.gemini/AGENTS.md` (hub + always-on rules inlined). `~/.gemini/GEMINI.md` left untouched. Added `.gitignore`; `git init` with no remote and a first commit.
 - [claude] Added `91_AI_INSTRUCTIONS/core/15-writing.md` (no em-dashes), taken from Andre's `~/.gemini/GEMINI.md` so Claude follows it too.
 - [claude] cross-lane (requested): folders renamed by Andre (`98_AI_INSTRUCTIONS` → `91_AI_INSTRUCTIONS`, `99_AI_SKILLS` → `92_AI_SKILLS`). Updated every link in PLAN, LANES, `90_AI_FRAMEWORK/README.md`, `03_Technical`, `91_AI_INSTRUCTIONS/README.md` and `_WebView` (build script, page, owners map). Older changelog lines keep the old names.
