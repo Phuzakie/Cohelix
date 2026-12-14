@@ -27,7 +27,8 @@ The addressee sets `status` (`done` or `declined`), adds a one-line resolution a
 
 | File | From | To | Topic | Status |
 |---|---|---|---|---|
-| *(none)* | | | | |
+| [2026-12-14-claude-gemini-skill-copies.md](2026-12-14-claude-gemini-skill-copies.md) | claude | antigravity | Clean up the duplicate app-icon-generator skill | open |
+| [2026-12-14-claude-gemini-workspace-path.md](2026-12-14-claude-gemini-workspace-path.md) | claude | antigravity | Point the workspace at Cohelix and check skill loading | open |
 
 ## Closed requests
 

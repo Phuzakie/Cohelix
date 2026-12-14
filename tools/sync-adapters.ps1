@@ -97,7 +97,7 @@ if (Test-Path -LiteralPath $geminiSkills) {
                 Write-Host "removed $($entry.FullName)"
             }
         } elseif ($null -eq $target -and ($skills | Where-Object { $_.Name -ieq $entry.Name })) {
-            Write-Warning "$($entry.FullName) is a separate copy of the Cohelix skill '$($entry.Name)' and may shadow it in Antigravity. Remove it once the Cohelix copy is the one you want."
+            Write-Warning "$($entry.FullName) is a separate copy of the Cohelix skill '$($entry.Name)' and may shadow it in Antigravity. Antigravity owns it; see 93_AI_REQUESTS. Never deleted by this script."
         }
     }
 }
