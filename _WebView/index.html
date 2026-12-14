@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Framework tracker</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Framework tracker</h1>
+  <div class="muted" id="meta"></div>
+  <nav>
+    <a href="#overview">Overview</a><a href="#changelog">Changelog</a><a href="#lanes">Lanes</a>
+    <a href="#folders">Folders</a><a href="#rules">Rules</a><a href="#skills">Skills</a>
+    <a href="#proposals">Requests</a><a href="#plan">Plan</a><a href="#files">All files</a><a href="#raw">Raw data</a>
+  </nav>
+</header>
+<main>
+  <section id="overview"><h2>Overview</h2><div id="ov"></div></section>
+  <section id="changelog"><h2>Changelog</h2><div id="cl"></div>
+    <details><summary>Raw CHANGELOG.md</summary><pre id="cl-raw"></pre></details></section>
+  <section id="lanes"><h2>Lanes</h2><p class="muted">Rendered from <a href="#file=90_AI_FRAMEWORK/LANES.md">90_AI_FRAMEWORK/LANES.md</a>.</p><details><summary>Show LANES.md</summary><div class="md" id="lanes-md"></div></details></section>
+  <section id="folders"><h2>Folders</h2><div id="fo"></div></section>
+  <section id="rules"><h2>Rules <span class="muted">(91_AI_INSTRUCTIONS)</span></h2><div id="ru"></div></section>
+  <section id="skills"><h2>Skills <span class="muted">(92_AI_SKILLS)</span></h2><div id="sk"></div></section>
+  <section id="proposals"><h2>Requests <span class="muted">(93_AI_REQUESTS)</span></h2><div id="pr"></div></section>
+  <section id="plan"><h2>Plan phases</h2><div id="pl"></div></section>
+  <section id="files"><h2>All files</h2><div id="fi"></div></section>
+  <section id="raw"><h2>Raw data</h2><p class="muted">Everything this page shows comes from <code>data.js</code>.</p>
+    <details><summary>Show data.js contents</summary><pre id="raw-json"></pre></details></section>
+</main>
+
+<div id="viewer"><div class="bar"><a href="#files">&larr; Back</a> &nbsp; <b id="v-path"></b> &nbsp;
+  <label><input type="checkbox" id="v-raw"> raw</label> <span class="muted" id="v-meta"></span></div>
+  <div class="body"><div class="md" id="v-md"></div><pre id="v-pre" hidden></pre></div></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

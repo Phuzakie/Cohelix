@@ -1,0 +1,30 @@
+/* Minimal, functional styles. Look and feel belongs to Antigravity's lane; restyle freely. */
+:root { --fg:#1d1d1f; --bg:#fff; --muted:#6b6b70; --line:#ddd; --soft:#f4f4f6; --accent:#2a5bd7; }
+@media (prefers-color-scheme: dark) {
+  :root { --fg:#e6e6e6; --bg:#18181a; --muted:#9a9aa0; --line:#333; --soft:#232326; --accent:#7aa2ff; }
+}
+* { box-sizing: border-box; }
+body { margin:0; font:15px/1.5 system-ui, "Segoe UI", sans-serif; color:var(--fg); background:var(--bg); }
+header, main { max-width: 1000px; margin: 0 auto; padding: 0 16px; }
+header { padding-top: 16px; border-bottom: 1px solid var(--line); }
+header h1 { margin: 0; font-size: 1.4em; }
+nav { display:flex; flex-wrap:wrap; gap: 4px 14px; padding: 8px 0; }
+a { color: var(--accent); }
+section { padding: 8px 0 24px; border-bottom: 1px solid var(--line); }
+h2 { font-size: 1.2em; margin: 16px 0 8px; }
+.muted { color: var(--muted); font-size: .9em; }
+table { border-collapse: collapse; width: 100%; margin: 6px 0; }
+th, td { text-align: left; padding: 4px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { background: var(--soft); }
+code, pre { font-family: Consolas, ui-monospace, monospace; font-size: .9em; background: var(--soft); }
+code { padding: 0 3px; }
+pre { padding: 8px; overflow: auto; white-space: pre-wrap; }
+.tag { display:inline-block; padding: 0 6px; border:1px solid var(--line); border-radius: 3px; font-size: .8em; }
+.tag.claude { border-color:#c96f3b; } .tag.antigravity { border-color:#3b8fc9; } .tag.cross { border-color:#c93b3b; }
+.stats { display:flex; flex-wrap:wrap; gap: 16px; } .stats div { min-width: 110px; } .stats b { font-size: 1.4em; display:block; }
+.md blockquote { margin: 0; padding-left: 10px; border-left: 3px solid var(--line); color: var(--muted); }
+.cl-day { margin: 10px 0 4px; } .cl-day + ul { margin-top: 0; }
+#viewer { position: fixed; inset: 0; background: var(--bg); overflow: auto; display: none; }
+#viewer.open { display: block; }
+#viewer .bar { position: sticky; top: 0; background: var(--soft); padding: 8px 16px; border-bottom: 1px solid var(--line); }
+#viewer .body { max-width: 1000px; margin: 0 auto; padding: 0 16px 40px; }

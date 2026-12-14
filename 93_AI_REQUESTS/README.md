@@ -1,0 +1,30 @@
+# 93_AI_REQUESTS
+
+The shared inbox. Anyone (Claude, Antigravity or Andre) leaves a request here for anyone else. It replaces the old `00_Planning/proposals` idea: a cross-lane proposal is just a request addressed to the lane owner.
+
+## When to write one
+
+- An agent wants a change in a lane it doesn't own (`90_AI_FRAMEWORK/LANES.md`, "How the lanes meet").
+- An agent needs something from Andre that can wait: a decision, a login, an asset, a deploy.
+- Andre wants to queue work for an agent without opening a session now.
+
+## How
+
+1. Copy `TEMPLATE.md` to `YYYY-MM-DD-<from>-<topic>.md` (e.g. `2026-12-14-claude-brand-colours.md`).
+2. Fill in the front matter and the What / Why / Impact sections.
+3. Add a row to the table below.
+4. Agents: tell Andre in your reply, naming the file.
+
+## Checking the inbox
+
+At the start of every framework session, each agent reads this table for `open` requests addressed to it (or to `any`) and mentions them before other work.
+
+## Closing
+
+The addressee sets `status` (`done` or `declined`), adds a one-line resolution at the bottom of the file, logs it in `CHANGELOG.md`, updates the table, and moves the file to `archive/`.
+
+## Open requests
+
+| File | From | To | Topic | Status |
+|---|---|---|---|---|
+| *(none yet)* | | | | |
