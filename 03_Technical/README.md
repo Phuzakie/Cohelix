@@ -12,7 +12,7 @@ Claude's lane. Standards, patterns and project notes that the rules in `91_AI_IN
 
 ## Contents
 
-- `standards/project-layout.md`: code folder layout, workbench/artifacts/deployments, Clean-Stale.ps1
+- `standards/project-layout.md`: code folder layout, `_branding/`, `_workbench/_artifacts/_deployments`, Clean-Stale.ps1
 - `standards/git-workflow.md`: noreply email, commit message style, branches
 - `standards/local-dev-servers.md`: devdock.json standard, port ranges, per-tool port config
 - `registry/ports.md`: every assigned dev server port

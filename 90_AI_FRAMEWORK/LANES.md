@@ -23,7 +23,7 @@ Andre works with two AI partners on purpose. Each does different things well, so
 - **Commercial websites:** Antigravity leads. Claude helps where a site needs real back-end or application logic.
 
 ### Framework files
-- `01_Branding\`, `02_Icons\`, `04_Design\`
+- `01_Branding\`, `04_Design\` (branding, icons, `_branding\` standard, and design systems)
 - `91_AI_INSTRUCTIONS\domains\` rules on design topics (e.g. `web-design.md`, `html-css.md`, `steam-games.md`), marked `owner: antigravity`
 - `91_AI_INSTRUCTIONS\agents\antigravity.md`, root `GEMINI.md`
 - Skills in `92_AI_SKILLS\` with `owner: antigravity` (e.g. `create-icon`, `apply-brand`, `build-landing-page`)
@@ -57,7 +57,7 @@ Andre works with two AI partners on purpose. Each does different things well, so
 |---|---|
 | `90_AI_FRAMEWORK\` (this folder) | **Andre**. Agents propose, Andre decides |
 | `00_Planning\`, `03_Technical\`, `tools\`, root files | Claude |
-| `01_Branding\`, `02_Icons\`, `04_Design\` | Antigravity |
+| `01_Branding\`, `04_Design\` | Antigravity |
 | `91_AI_INSTRUCTIONS\core\`, `languages\` | Claude (Antigravity proposes changes) |
 | `91_AI_INSTRUCTIONS\domains\<file>` | By topic: design → Antigravity, everything else → Claude (`owner` in front matter) |
 | `91_AI_INSTRUCTIONS\agents\<agent>.md` | That agent |

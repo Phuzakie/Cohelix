@@ -22,7 +22,7 @@ Read first: `03_Technical/standards/local-dev-servers.md`, `03_Technical/registr
 3. **Set it in the tool's own config** with the exact shape from the standard (Vite `server.port` + `strictPort: true`; `angular.json` serve `port`; `launchSettings.json`; `Number(process.env.PORT || N)`; `mkdocs.yml` `dev_addr`). Bind `127.0.0.1`. Edit only the value; keep the file's formatting, encoding and line endings.
 4. **Write or extend `devdock.json`** at the project root: `id`, `name`, `port`, `url` with `{port}`, `command`. Static sites use `{devdock} --serve {projectFolder} --port {port}`. Add `requiredFiles` for `node_modules` entry points and `.env` files, and `prerequisitePorts` for databases.
 5. **Update `registry/ports.md`** (row and "Next free" line). That file is in the Framework, Claude's lane: add a `CHANGELOG.md` entry.
-6. **Make sure** the project's `.gitignore` has `workbench/`, `artifacts/`, `deployments/`.
+6. **Make sure** the project's `.gitignore` has `_workbench/`, `_artifacts/`, `_deployments/`.
 7. **Build or start once** if Andre wants it checked; otherwise just confirm the JSON parses.
 
 ## Done when

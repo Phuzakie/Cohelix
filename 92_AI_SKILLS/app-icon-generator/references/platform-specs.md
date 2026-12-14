@@ -15,7 +15,7 @@ Per Steamworks Documentation (*Store Presence -> Graphical Assets -> Community a
 ## 2. Web (`web`)
 Apple-style continuous superellipse squircle (`|x/a|^3.8 + |y/b|^3.8 <= 1`, 4x4 supersampled anti-aliasing, subtle inner glass rim on `>= 48px`) with transparent outer corners (`alpha = 0`):
 - `<webOut>/icons/icon-{16,32,48,64,128,180,192,256,512,1024}.png`
-- `<webOut>/apple-touch-icon.png` (`180x180`)
+- `<webOut>/apple-touch-icon.png` (`180x180`, opaque full-bleed PNG so iOS never renders black corners)
 - `<webOut>/favicon.ico` (multi-res `16, 32, 48` px packed from the rounded transparent PNGs)
 - `<webOut>/site.webmanifest` (PWA manifest referencing `192`, `512`, and `1024`)
 
@@ -31,7 +31,9 @@ Per Google Play Console & Android Launcher guidelines:
 - `android/play-store-512.png` (`512x512` opaque PNG for Google Play Console; Play applies rounded corners automatically).
 - `android/res/mipmap-{mdpi,hdpi,xhdpi,xxhdpi,xxxhdpi}/ic_launcher.png` (`48, 72, 96, 144, 192` px, squircle transparent).
 - `android/res/mipmap-{mdpi,hdpi,xhdpi,xxhdpi,xxxhdpi}/ic_launcher_round.png` (`48, 72, 96, 144, 192` px, circular transparent).
-- `android/res/mipmap-xxxhdpi/ic_launcher_foreground.png` (`432x432` adaptive foreground layer).
+- `android/res/mipmap-xxxhdpi/ic_launcher_foreground.png` (`432x432` adaptive foreground layer, transparent; uses `-ForegroundPath` when supplied)
+- `android/res/mipmap-xxxhdpi/ic_launcher_background.png` (`432x432` adaptive background layer, opaque; exported when `-BackgroundPath` is supplied)
+- `android/res/mipmap-xxxhdpi/ic_launcher_monochrome.png` (`432x432` adaptive monochrome layer, transparent; exported when `-MonochromePath` is supplied)
 
 ## 5. Desktop / Electron (`desktop`)
 Matches `electron-builder` and Windows/macOS/Linux conventions with Apple-style continuous squircle rounded corners (`|x/a|^3.8 + |y/b|^3.8 <= 1`, transparent outer corners `alpha = 0`, subtle inner glass rim on `>= 48px`):

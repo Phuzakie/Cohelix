@@ -9,6 +9,11 @@ Desktop.ini
 *.log
 
 # Scratch, reports and packages (same rule as C:\Development\Code)
+_workbench/
+_artifacts/
+_deployments/
+
+# Legacy un-prefixed scratch folders (transition)
 workbench/
 artifacts/
 deployments/

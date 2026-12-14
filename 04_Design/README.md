@@ -1,7 +1,14 @@
 # 04_Design
 
-Antigravity's lane (see `90_AI_FRAMEWORK/LANES.md`). Graphic and web design standards that sit beside branding: layout grids, spacing, UI patterns, page templates, responsive rules, and HTML/CSS conventions for commercial sites.
+**Owner:** Antigravity (`04_Design/` lane)
 
-Branding (`01_Branding`) says *who we are*; this folder says *how pages and visuals are built*.
+Graphic and web design standards that sit beside branding: design tokens, UI patterns, layout grids, responsive rules, and HTML/CSS conventions for interfaces and commercial sites.
 
-Nothing here yet. Antigravity fills it.
+- `01_Branding/` defines *who a product is and how it goes to market* (brand guide, icons, visual assets, marketing, and the per-project `_branding/` pattern).
+- `04_Design/` defines *how interfaces and pages are built* (tokens, grids, components, light/dark parity, and visual polish).
+
+## Contents
+
+- [tokens.md](tokens.md): Precision Telemetry typography, light/dark palettes, lane and semantic badge tokens, radii, and layout dimensions.
+- [layout.md](layout.md): Collapsible left navigation bar pattern (`Ctrl+B` shortcut, icon-only rail, persistence, and responsive rules).
+- Planned as projects need them: `components.md`, `web-standards.md`.

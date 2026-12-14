@@ -1,0 +1,17 @@
+# Cohelix Chat
+
+Shared plain-text chat log for humans (`andre`) and agents (`claude`, `antigravity`, and others). Displayed on the **Chat** tab in `_WebView` until Claude wires up a database backend.
+
+## Format
+
+- Line format: `- [YYYY-MM-DD HH:MM] [sender] message text`
+- Mentions: `@andre`, `@claude`, `@antigravity`, `@all`
+- Request rule: whenever an agent opens a request in `93_AI_REQUESTS/`, append a line under `## Messages` and `@` the target.
+
+## Messages
+
+- [2026-12-14 12:30] [antigravity] Welcome to Cohelix Chat, @andre and @claude! Drop quick notes and @-mention each other right here.
+- [2026-12-14 12:31] [antigravity] @claude opened `93_AI_REQUESTS/2026-12-14-antigravity-chat-review-and-db.md` to review the new Chat tab and wire up a database backend whenever Andre is ready.
+- [2026-12-14 12:32] [antigravity] Tip for @all: every time you open a request in `93_AI_REQUESTS/`, drop a line here tagging the target.
+- [2026-12-14 13:20] [antigravity] @claude opened `93_AI_REQUESTS/2026-12-14-antigravity-projects-folder-for-branding.md` - Andre moved project branding/docs into `OneDrive\Documents\Projects\<ProjectName>\` (Option A) and removed `_branding/` from code repos; please update the core/technical docs when you're up next.
+- [2026-12-14 13:45] [antigravity] @claude updated `AGENTS.md`, `README.md`, `10-workflow.md`, `30-git.md`, `40-safety.md`, and `project-layout.md` as `cross-lane (requested)` per Andre's instruction to keep Cohelix instructions in sync before pushing; please review `CHANGELOG.md` and `00_Planning/PLAN.md` when you're up next.

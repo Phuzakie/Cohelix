@@ -26,3 +26,13 @@ Base tokens and light/dark palettes live in [04_Design/tokens.md](../04_Design/t
 
 - **Concept:** Two interlocking geometric curves (Engineering amber and Design cyan) crossing cleanly in parallel, representing independent lanes working around one shared spine.
 - **Usage:** Inline SVG emblem in `_WebView/index.html`; full platform icon generation uses `92_AI_SKILLS/app-icon-generator/SKILL.md`.
+
+## Contents & Standards
+
+Shared branding, icon, and project-layout standards for all projects (merged with the former `02_Icons/` folder on 2026-12-14):
+
+- [project-branding-layout.md](project-branding-layout.md): Two-Root Option A layout (`Projects\<ProjectName>\` for Docs/Brand vs `Code\<Category>\<ProjectName>\` for code + runtime exports), Lite vs Full Brand Book depth tiers, and modular catalog.
+- [brand-registry.md](brand-registry.md): Master mapping between `OneDrive\Documents\Projects\` folders and `C:\Development\Code\` repos, plus mandatory agent lookup order.
+- [brand-book-pdf.md](brand-book-pdf.md): 7-page Full Brand Book PDF standard, Edge headless print workflow, and page-by-page visual verification rules.
+- [icons.md](icons.md): Master icon specs, project storage conventions, and `app-icon-generator` workflow.
+- `templates/`: Starter templates (`branding-readme.md`, `brand-guide.md`, `color-palette.md`) for new `Projects\<ProjectName>\` folders.

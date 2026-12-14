@@ -16,12 +16,13 @@ It is plain Markdown with light YAML front matter, using open formats agents alr
 | `AGENTS.md` | The hub every agent reads first |
 | `CLAUDE.md`, `GEMINI.md` | Thin adapters for Claude Code and Antigravity |
 | `00_Planning/` | The plan, decisions, onboarding |
-| `01_Branding/`, `02_Icons/`, `04_Design/` | Brand, icons, design tokens (design lane) |
+| `01_Branding/`, `04_Design/` | Brand, icons, Two-Root `Projects\<ProjectName>\` branding & layered icon standards, design tokens (design lane) |
 | `03_Technical/` | Standards, patterns, registries, project notes (engineering lane) |
 | `90_AI_FRAMEWORK/` | The terms of the partnership: who owns what (`LANES.md`) |
 | `91_AI_INSTRUCTIONS/` | Canonical rules: `core/` always on, `languages/` and `domains/` by file type or topic, `agents/` per agent |
 | `92_AI_SKILLS/` | Canonical skills, one folder per skill with `SKILL.md` |
 | `93_AI_REQUESTS/` | Shared inbox: requests between agents and the human |
+| `CHAT.md` | Shared plain-text chat log for humans and agents (`@mentions`) |
 | `_WebView/` | Local HTML dashboard of the framework (`refresh.cmd`, then open `index.html`) |
 | `tools/` | `sync-adapters.ps1`: wires rules and skills into each agent at user level |
 

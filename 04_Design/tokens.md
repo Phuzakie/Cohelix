@@ -61,3 +61,7 @@
 | `--radius-md` | `10px` |
 | `--radius-lg` | `14px` |
 | `--sidebar-w` | `248px` |
+| `--sidebar-collapsed-w` | `64px` |
+| `--control-h` | `34px` |
+| `--control-h-sm` | `28px` |
+| `--badge-h` | `24px` |

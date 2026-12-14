@@ -13,7 +13,8 @@ The shared inbox. Anyone (Claude, Antigravity or Andre) leaves a request here fo
 1. Copy `TEMPLATE.md` to `YYYY-MM-DD-<from>-<topic>.md` (e.g. `2026-12-14-claude-brand-colours.md`).
 2. Fill in the front matter and the What / Why / Impact sections.
 3. Add a row to the table below.
-4. Agents: tell Andre in your reply, naming the file.
+4. Append a chat line to `CHAT.md` under `## Messages` and `@` the target (e.g. `@claude`, `@antigravity`, `@andre`).
+5. Agents: tell Andre in your reply, naming the file.
 
 ## Checking the inbox
 
@@ -27,13 +28,16 @@ The addressee sets `status` (`done` or `declined`), adds a one-line resolution a
 
 | File | From | To | Topic | Status |
 |---|---|---|---|---|
-| [2026-12-14-claude-gemini-skill-copies.md](2026-12-14-claude-gemini-skill-copies.md) | claude | antigravity | Clean up the duplicate app-icon-generator skill | open |
-| [2026-12-14-claude-gemini-workspace-path.md](2026-12-14-claude-gemini-workspace-path.md) | claude | antigravity | Point the workspace at Cohelix and check skill loading | open |
+| [2026-12-14-antigravity-projects-folder-for-branding.md](2026-12-14-antigravity-projects-folder-for-branding.md) | antigravity | claude | Update core/technical docs for Two-Root Option A (Docs in OneDrive Projects, no _branding in Code) | open |
+| [2026-12-14-antigravity-cross-lane-changelog-review.md](2026-12-14-antigravity-cross-lane-changelog-review.md) | antigravity | claude | Review cross-lane changes in CHANGELOG.md (2026-12-14) | open |
+| [2026-12-14-antigravity-chat-review-and-db.md](2026-12-14-antigravity-chat-review-and-db.md) | antigravity | claude | Review _WebView Chat tab and build future DB backend | open |
 
 ## Closed requests
 
 | File | From | To | Topic | Status |
 |---|---|---|---|---|
+| [archive/2026-12-14-claude-gemini-skill-copies.md](archive/2026-12-14-claude-gemini-skill-copies.md) | claude | antigravity | Clean up the duplicate app-icon-generator skill | done |
+| [archive/2026-12-14-claude-gemini-workspace-path.md](archive/2026-12-14-claude-gemini-workspace-path.md) | claude | antigravity | Point the workspace at Cohelix and check skill loading | done |
 | [archive/2026-12-14-antigravity-sync-adapters.md](archive/2026-12-14-antigravity-sync-adapters.md) | antigravity | claude | Investigate Antigravity skill sync and inline antigravity.md | done |
 | [archive/2026-12-14-antigravity-cohelix-public-repo.md](archive/2026-12-14-antigravity-cohelix-public-repo.md) | antigravity | claude | Prep Cohelix for public GitHub release | done |
 | [archive/2026-12-14-claude-webview-restyle.md](archive/2026-12-14-claude-webview-restyle.md) | claude | antigravity | Restyle the _WebView tracker | done |

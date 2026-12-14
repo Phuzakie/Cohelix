@@ -12,7 +12,7 @@
 $ErrorActionPreference = 'Stop'
 $web  = $PSScriptRoot
 $root = Split-Path $web -Parent
-$skip = @('_WebView', '.git', 'node_modules', 'workbench')
+$skip = @('_WebView', '.git', 'node_modules', 'workbench', '_workbench')
 
 function Get-Rel([string]$full) {
   return $full.Substring($root.Length).TrimStart('\', '/').Replace('\', '/')

@@ -1,6 +1,11 @@
 param(
-  [Parameter(Mandatory = $true)]
-  [string]$SourcePath,
+  [string]$SourcePath = '',
+
+  [string]$ForegroundPath = '',
+
+  [string]$BackgroundPath = '',
+
+  [string]$MonochromePath = '',
 
   [Parameter(Mandatory = $true)]
   [string]$OutputRoot,
@@ -47,7 +52,7 @@ if (-not $WebOutDir) {
 }
 
 if (-not $StagingDir) {
-  $StagingDir = Join-Path $OutputRoot 'workbench\icon-staging'
+  $StagingDir = Join-Path $OutputRoot '_workbench\icon-staging'
 } elseif (-not [System.IO.Path]::IsPathRooted($StagingDir)) {
   $StagingDir = Join-Path $OutputRoot $StagingDir
 }
@@ -184,7 +189,32 @@ public static class IconShapeMask {
 }
 '@
 
-$srcImg = [System.Drawing.Bitmap]::new($SourcePath)
+if ($SourcePath) {
+  $srcImg = [System.Drawing.Bitmap]::new($SourcePath)
+} elseif ($ForegroundPath -and $BackgroundPath) {
+  $bgTmp = [System.Drawing.Bitmap]::new($BackgroundPath)
+  $fgTmp = [System.Drawing.Bitmap]::new($ForegroundPath)
+  try {
+    $srcImg = New-Object System.Drawing.Bitmap(1024, 1024, [System.Drawing.Imaging.PixelFormat]::Format32bppArgb)
+    $gComp = [System.Drawing.Graphics]::FromImage($srcImg)
+    try {
+      $gComp.CompositingMode = [System.Drawing.Drawing2D.CompositingMode]::SourceOver
+      $gComp.CompositingQuality = [System.Drawing.Drawing2D.CompositingQuality]::HighQuality
+      $gComp.InterpolationMode = [System.Drawing.Drawing2D.InterpolationMode]::HighQualityBicubic
+      $gComp.SmoothingMode = [System.Drawing.Drawing2D.SmoothingMode]::HighQuality
+      $gComp.PixelOffsetMode = [System.Drawing.Drawing2D.PixelOffsetMode]::HighQuality
+      $gComp.DrawImage($bgTmp, 0, 0, 1024, 1024)
+      $gComp.DrawImage($fgTmp, 0, 0, 1024, 1024)
+    } finally {
+      $gComp.Dispose()
+    }
+  } finally {
+    $bgTmp.Dispose()
+    $fgTmp.Dispose()
+  }
+} else {
+  throw "Provide either -SourcePath or both -ForegroundPath and -BackgroundPath."
+}
 try {
   Write-Output ("Source dimensions: {0}x{1}" -f $srcImg.Width, $srcImg.Height)
   Write-Output ("Selected targets:  {0}" -f ($targetList -join ', '))
@@ -243,12 +273,17 @@ try {
       try {
         [IconShapeMask]::ApplySuperellipse($bmp, 3.8, $true)
         $bmp.Save((Join-Path $webIconsDir ("icon-{0}.png" -f $s)), [System.Drawing.Imaging.ImageFormat]::Png)
-        if ($s -eq 180) {
-          $bmp.Save((Join-Path $WebOutDir 'apple-touch-icon.png'), [System.Drawing.Imaging.ImageFormat]::Png)
-        }
       } finally {
         $bmp.Dispose()
       }
+    }
+
+    # iOS home-screen touch icon must be opaque (alpha=255) so iOS never renders black corners
+    $appleBmp = Resize-SquareBitmap $srcImg 180 $true
+    try {
+      $appleBmp.Save((Join-Path $WebOutDir 'apple-touch-icon.png'), [System.Drawing.Imaging.ImageFormat]::Png)
+    } finally {
+      $appleBmp.Dispose()
     }
   }
 
@@ -310,11 +345,49 @@ try {
 
     $fgDir = Join-Path $androidDir 'res\mipmap-xxxhdpi'
     Ensure-Dir $fgDir
-    $fgBmp = Resize-SquareBitmap $srcImg 432 $false
+
+    if ($ForegroundPath) {
+      $fgSrc = [System.Drawing.Bitmap]::new($ForegroundPath)
+      try {
+        $fgBmp = Resize-SquareBitmap $fgSrc 432 $false
+      } finally {
+        $fgSrc.Dispose()
+      }
+    } else {
+      $fgBmp = Resize-SquareBitmap $srcImg 432 $false
+    }
     try {
       $fgBmp.Save((Join-Path $fgDir 'ic_launcher_foreground.png'), [System.Drawing.Imaging.ImageFormat]::Png)
     } finally {
       $fgBmp.Dispose()
+    }
+
+    if ($BackgroundPath) {
+      $bgSrc = [System.Drawing.Bitmap]::new($BackgroundPath)
+      try {
+        $bgBmp = Resize-SquareBitmap $bgSrc 432 $true
+      } finally {
+        $bgSrc.Dispose()
+      }
+      try {
+        $bgBmp.Save((Join-Path $fgDir 'ic_launcher_background.png'), [System.Drawing.Imaging.ImageFormat]::Png)
+      } finally {
+        $bgBmp.Dispose()
+      }
+    }
+
+    if ($MonochromePath) {
+      $monoSrc = [System.Drawing.Bitmap]::new($MonochromePath)
+      try {
+        $monoBmp = Resize-SquareBitmap $monoSrc 432 $false
+      } finally {
+        $monoSrc.Dispose()
+      }
+      try {
+        $monoBmp.Save((Join-Path $fgDir 'ic_launcher_monochrome.png'), [System.Drawing.Imaging.ImageFormat]::Png)
+      } finally {
+        $monoBmp.Dispose()
+      }
     }
   }
 } finally {

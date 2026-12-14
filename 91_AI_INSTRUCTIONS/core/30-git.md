@@ -16,5 +16,5 @@ Source: DeveloperDock history and fixes (2026-12). Details: [03_Technical/standa
 - Commit or push only when Andre asks. Work on a branch when you are on the default branch, unless the project says otherwise.
 - Commit subject: an imperative sentence that says what changed for the user ("Let devdock.json own its servers"), no type prefix, no trailing period.
 - Commit body: plain sentences or short bullets on what changed and why, wrapped near 80 columns. End with the agent's attribution trailer.
-- Every new or touched `.gitignore` lists `workbench/`, `artifacts/` and `deployments/`.
+- Every new or touched `.gitignore` lists `_workbench/`, `_artifacts/` and `_deployments/`.
 - Never commit secrets (`.env`, `*.pfx`, publish profiles). Keep `.env.example` committed.

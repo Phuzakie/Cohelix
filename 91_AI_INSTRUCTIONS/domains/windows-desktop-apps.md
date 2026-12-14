@@ -10,7 +10,7 @@ version: 1
 
 # Windows desktop apps (WPF)
 
-Source: DeveloperDock UI and app shell, 2026-12. Branding (colours, fonts, icons) belongs to `01_Branding` and `02_Icons`; follow those where they exist.
+Source: DeveloperDock UI and app shell, 2026-12. Branding (colours, fonts, icons) belongs to `01_Branding` and `04_Design`; follow those where they exist.
 
 - Labels on buttons, chips and tabs use Title Case ("Start All", "Fix Conflicts Now"). Body text and tooltips use sentence case.
 - Dark themes theme everything, including scrollbars and tooltips; no stock light controls left over.

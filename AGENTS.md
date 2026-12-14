@@ -15,13 +15,13 @@ All paths below are relative to `C:\Development\Cohelix`. Open and read the link
 
 ## 2. Check the inbox
 
-At the start of any framework session, read the table in [93_AI_REQUESTS/README.md](93_AI_REQUESTS/README.md) for `open` requests addressed to you or to `any`, and mention them before other work.
+At the start of any framework session, read the table in [93_AI_REQUESTS/README.md](93_AI_REQUESTS/README.md) for `open` requests addressed to you or to `any`, and mention them before other work. Whenever you open a request in `93_AI_REQUESTS/`, append a chat line in [CHAT.md](CHAT.md) and `@` the target.
 
 ## 3. Always-on rules
 
 Follow these in every project:
 
-- [91_AI_INSTRUCTIONS/core/10-workflow.md](91_AI_INSTRUCTIONS/core/10-workflow.md): build vs test, self-contained projects, `workbench/` `artifacts/` `deployments/`, cleanup
+- [91_AI_INSTRUCTIONS/core/10-workflow.md](91_AI_INSTRUCTIONS/core/10-workflow.md): build vs test, self-contained projects, `_workbench/` `_artifacts/` `_deployments/`, Two-Root `Projects\<ProjectName>\` branding, cleanup
 - [91_AI_INSTRUCTIONS/core/15-writing.md](91_AI_INSTRUCTIONS/core/15-writing.md): no em-dashes, anywhere
 - [91_AI_INSTRUCTIONS/core/30-git.md](91_AI_INSTRUCTIONS/core/30-git.md): noreply email, commit style, ignores, secrets
 - [91_AI_INSTRUCTIONS/core/40-safety.md](91_AI_INSTRUCTIONS/core/40-safety.md): processes, deploys, deletions, backups
@@ -32,6 +32,7 @@ Read the matching file when you touch these:
 
 | When you work on | Read |
 |---|---|
+| Branding, icons, `Projects\<ProjectName>\` | [91_AI_INSTRUCTIONS/domains/branding.md](91_AI_INSTRUCTIONS/domains/branding.md) |
 | C# / .NET / XAML | [91_AI_INSTRUCTIONS/languages/csharp.md](91_AI_INSTRUCTIONS/languages/csharp.md) |
 | WPF desktop apps | [91_AI_INSTRUCTIONS/domains/windows-desktop-apps.md](91_AI_INSTRUCTIONS/domains/windows-desktop-apps.md) |
 | Local dev servers, ports, `devdock.json` | [91_AI_INSTRUCTIONS/domains/local-dev-servers.md](91_AI_INSTRUCTIONS/domains/local-dev-servers.md) |
@@ -41,7 +42,7 @@ Full list: [91_AI_INSTRUCTIONS/README.md](91_AI_INSTRUCTIONS/README.md).
 ## 5. Reference
 
 - Standards, patterns, registries and project notes: [03_Technical/README.md](03_Technical/README.md). Check [03_Technical/registry/ports.md](03_Technical/registry/ports.md) before choosing a port.
-- Branding and design: `01_Branding/`, `02_Icons/`, `04_Design/` (Antigravity's lane; everyone reads them before building UI).
+- Branding and design: `01_Branding/`, `04_Design/` (Antigravity's lane; includes icons, the Two-Root `Projects\<ProjectName>\` pattern, and `brand-registry.md`; everyone reads them before building UI).
 - Skills live in `92_AI_SKILLS/<name>/SKILL.md` and are linked into each agent's global skills folder, so they are already available to you.
 - The plan behind all this: [00_Planning/PLAN.md](00_Planning/PLAN.md).
 

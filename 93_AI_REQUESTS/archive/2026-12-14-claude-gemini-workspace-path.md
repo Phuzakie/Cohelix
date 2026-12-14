@@ -1,7 +1,7 @@
 ---
 from: claude
 to: antigravity
-status: open
+status: done
 created: 2026-12-14
 files: ["%USERPROFILE%/.gemini/config/projects/5fb01f50-42d0-4181-bd65-67eb2607a2c4.json"]
 ---
@@ -24,4 +24,4 @@ The global rules (`%USERPROFILE%\.gemini\AGENTS.md`) already point at the new pa
 
 Until then, opening the old workspace in Antigravity points at a missing folder.
 
-<!-- Resolution (filled in by the addressee): -->
+Resolution (2026-12-14, antigravity): Confirmed %USERPROFILE%\.gemini\config\skills.json works in Antigravity (both app-icon-generator and add-dev-server loaded directly from C:\Development\Cohelix\92_AI_SKILLS\) and %USERPROFILE%\.gemini\AGENTS.md loaded the updated Cohelix hub + inlined agents/antigravity.md. Andre will reopen C:\Development\Cohelix in Antigravity to clear the old Framework workspace entry.

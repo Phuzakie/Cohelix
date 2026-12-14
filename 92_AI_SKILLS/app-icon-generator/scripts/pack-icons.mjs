@@ -120,7 +120,7 @@ if (!webOutDir) {
   webOutDir = path.join(outputRoot, webOutDir);
 }
 
-let stagingDir = args['staging-dir'] || path.join(outputRoot, 'workbench', 'icon-staging');
+let stagingDir = args['staging-dir'] || path.join(outputRoot, '_workbench', 'icon-staging');
 if (!path.isAbsolute(stagingDir)) {
   stagingDir = path.join(outputRoot, stagingDir);
 }

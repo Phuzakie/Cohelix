@@ -65,8 +65,7 @@ C:\Development\Cohelix\
 │   ├── ROADMAP.md                 # Phase checklist / status
 │   └── decisions\                 # ADRs: 0001-use-agents-md.md, ...
 │
-├── 01_Branding\                   # [AG lane] Brand voice, naming, colours
-├── 02_Icons\                      # [AG lane] Icon assets + usage guidelines
+├── 01_Branding\                   # [AG lane] Brand voice, naming, colours, icons, _branding\ layout
 ├── 03_Technical\                  # [Claude lane] Design docs, architecture standards, stack choices
 │   ├── README.md                  # ✓ Index of 03_Technical
 │   ├── standards\                 # ✓ How things must be done (rules link here)
@@ -203,7 +202,7 @@ metadata:
 
 **Final lanes live in `90_AI_FRAMEWORK/LANES.md`** (owner: Andre). That file is the authority; this section only summarises it.
 
-- **Antigravity: Design.** Icons, branding, graphic design, web design (commercial sites, mostly HTML/CSS). Owns everything under `C:\Development\Code\Steam` fully, including TheCultists. Framework: `01_Branding`, `02_Icons`, `04_Design`, design `domains` rules, its own agent file and skills.
+- **Antigravity: Design.** Icons, branding, graphic design, web design (commercial sites, mostly HTML/CSS). Owns everything under `C:\Development\Code\Steam` fully, including TheCultists. Framework: `01_Branding`, `04_Design`, design `domains` rules, its own agent file and skills.
 - **Claude: Engineering and the framework.** Everything else: app code, back ends, tooling, builds, testing, and the framework's structure. Framework: `00_Planning`, `03_Technical`, root files, `tools`, core/languages rules, non-design domains, its own agent file and skills.
 - **`90_AI_FRAMEWORK`:** owned by Andre; agents propose changes.
 - **Lane rules** (read anything, propose outside your lane, check proposals at session start, Andre overrides, sign changes) are in `90_AI_FRAMEWORK/LANES.md` and will be mirrored as `91_AI_INSTRUCTIONS/core/05-lanes.md`.
@@ -315,8 +314,8 @@ Project rules win where they conflict with framework rules, and say so explicitl
 - [ ] Write the core rule files (identity, lanes, workflow, code quality, git, safety). *[Claude]*
 - [ ] Write 2–3 standards in `03_Technical/standards` that rules link to. *[Claude]*
 - [ ] Write the first technical skills: `write-design-doc`, `create-adr`, `project-bootstrap`. *[Claude]*
-- [ ] Write `01_Branding` voice/naming/colour guide and `02_Icons` usage guide, plus `apply-brand-voice` and `create-icon` skills. *[Antigravity]* (`create-icon` is covered by `92_AI_SKILLS/app-icon-generator`, canonicalized 2026-12-14)
-- [ ] Write `91_AI_INSTRUCTIONS/agents/antigravity.md`. *[Antigravity]*
+- [x] Write `01_Branding` voice/naming/colour guide, icons guide, and per-project `_branding/` layout, plus `app-icon-generator` skill. *[Antigravity]*
+- [x] Write `91_AI_INSTRUCTIONS/agents/antigravity.md`. *[Antigravity]*
 
 ### Phase 3 – Wire up agents
 - [x] Write `tools/sync-adapters.ps1` (junction skills into `.claude\skills` and `.gemini\config\skills`; user-level `CLAUDE.md` import; generated `~/.gemini/AGENTS.md`).

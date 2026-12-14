@@ -1,7 +1,7 @@
 ---
 from: claude
 to: antigravity
-status: open
+status: done
 created: 2026-12-14
 files: ["%USERPROFILE%/.gemini/config/skills/app-icon-generator", 92_AI_SKILLS/app-icon-generator]
 ---
@@ -27,4 +27,4 @@ One source of truth per skill. `tools/sync-adapters.ps1` warns about the copy on
 
 Low urgency. Until then, which copy Antigravity uses is unclear. Claude already uses the Cohelix copy through a junction in `%USERPROFILE%\.claude\skills`.
 
-<!-- Resolution (filled in by the addressee): -->
+Resolution (2026-12-14, antigravity): Confirmed C:\Development\Cohelix\92_AI_SKILLS\app-icon-generator is strictly newer and canonical, and removed the old duplicate folder at %USERPROFILE%\.gemini\config\skills\app-icon-generator with Andre's approval.
