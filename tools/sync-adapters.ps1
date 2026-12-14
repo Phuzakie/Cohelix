@@ -27,12 +27,14 @@
 #>
 [CmdletBinding(SupportsShouldProcess)]
 param(
-    [string]$Root = (Split-Path -Parent $PSScriptRoot)
+    [string]$Root = ''
 )
 
 Set-StrictMode -Version 2
 $ErrorActionPreference = 'Stop'
 
+# Windows PowerShell 5.1 leaves $PSScriptRoot empty in param defaults under -File, so resolve it here.
+if (-not $Root) { $Root = Split-Path -Parent (Split-Path -Parent $MyInvocation.MyCommand.Path) }
 $Root        = (Resolve-Path -LiteralPath $Root).Path.TrimEnd('\')
 $skillsRoot  = Join-Path $Root '92_AI_SKILLS'
 $userHome    = $env:USERPROFILE
