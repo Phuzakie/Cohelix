@@ -60,7 +60,7 @@ window.FRAMEWORK_DATA = {
                     {
                         "name":  "tools",
                         "files":  1,
-                        "lastModified":  "2026-12-14 11:20",
+                        "lastModified":  "2026-12-14 11:22",
                         "summary":  ""
                     }
                 ],
@@ -684,8 +684,8 @@ window.FRAMEWORK_DATA = {
                   },
                   {
                       "path":  "tools/sync-adapters.ps1",
-                      "size":  9582,
-                      "modified":  "2026-12-14 11:20"
+                      "size":  9750,
+                      "modified":  "2026-12-14 11:22"
                   }
               ]
 };
