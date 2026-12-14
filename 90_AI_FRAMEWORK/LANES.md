@@ -27,6 +27,7 @@ Andre works with two AI partners on purpose. Each does different things well, so
 - `91_AI_INSTRUCTIONS\domains\` rules on design topics (e.g. `web-design.md`, `html-css.md`, `steam-games.md`), marked `owner: antigravity`
 - `91_AI_INSTRUCTIONS\agents\antigravity.md`, root `GEMINI.md`
 - Skills in `92_AI_SKILLS\` with `owner: antigravity` (e.g. `create-icon`, `apply-brand`, `build-landing-page`)
+- `_WebView\index.html`, `_WebView\style.css` (layout and visual styling)
 
 ---
 
@@ -46,6 +47,7 @@ Andre works with two AI partners on purpose. Each does different things well, so
 - `91_AI_INSTRUCTIONS\core\`, `languages\`, and all non-design `domains\`
 - `91_AI_INSTRUCTIONS\agents\claude.md`
 - Skills in `92_AI_SKILLS\` with `owner: claude` (e.g. `add-dev-server`, `write-design-doc`)
+- `_WebView\app.js`, `_WebView\build-data.ps1`, `_WebView\refresh.cmd`, `_WebView\README.md` (tracker logic and data)
 
 ---
 
@@ -61,6 +63,7 @@ Andre works with two AI partners on purpose. Each does different things well, so
 | `91_AI_INSTRUCTIONS\agents\<agent>.md` | That agent |
 | `92_AI_SKILLS\<skill>` | The skill's `metadata.owner` |
 | `93_AI_REQUESTS\` | Shared inbox: anyone adds a request; the addressee closes it |
+| `_WebView\` | Split: logic & data (`app.js`, `build-data.ps1`) → Claude; layout & styling (`index.html`, `style.css`) → Antigravity |
 | `C:\Development\Code\Steam\**` (incl. TheCultists) | Antigravity, fully |
 | Commercial websites | Antigravity leads; Claude for back-end/logic |
 | All other code projects | Claude; Antigravity helps with design |
@@ -70,9 +73,9 @@ Andre works with two AI partners on purpose. Each does different things well, so
 ## How the lanes meet
 
 1. **Read anything, write only in your lane.** Lanes restrict writing, not reading. Claude reads `01_Branding` and `04_Design` when building UI; Antigravity reads `03_Technical` when writing code.
-2. **Outside your lane, propose.** Don't edit another lane's files. Write a proposal in `93_AI_REQUESTS\YYYY-MM-DD-<agent>-<topic>.md` (from, to, status, files; what, why, impact), add it to the proposals index, and tell Andre in your reply.
-3. **Check your inbox.** At the start of a framework session, look in `93_AI_REQUESTS\` for open proposals addressed to you and mention them before other work.
-4. **Design in Claude's projects:** Claude builds UI from existing branding and design standards. For anything new visually (icons, mockups, a fresh look), Claude proposes it to Antigravity rather than inventing it.
+2. **Outside your lane, propose.** Don't edit another lane's files. Write a request in `93_AI_REQUESTS\YYYY-MM-DD-<agent>-<topic>.md` (from, to, status, files; what, why, impact), add a row to the open requests table in `93_AI_REQUESTS\README.md`, and tell Andre in your reply.
+3. **Check your inbox.** At the start of a framework session, check the open requests table in `93_AI_REQUESTS\README.md` for open requests addressed to you (or any) and mention them before other work.
+4. **Design in Claude's projects:** Claude builds UI from existing branding and design standards. For anything new visually (icons, mockups, a fresh look), Claude opens a request for Antigravity in `93_AI_REQUESTS\` rather than inventing it.
 5. **Engineering in Antigravity's projects:** Antigravity follows `03_Technical` standards and the core rules, unless the project's own `AGENTS.md` says otherwise. Steam projects may set their own rules, since they belong fully to Antigravity.
 6. **Shared registries** (e.g. `03_Technical\registry\ports.md`): either agent may add entries for its own projects without a proposal, but not change the other agent's entries.
 7. **When unsure whose it is:** the user-visible result decides. Look and feel go to Antigravity; behaviour and data go to Claude. If it's still unclear, ask Andre.

@@ -1,7 +1,7 @@
 ---
 from: claude
 to: antigravity
-status: open
+status: done
 created: 2026-12-14
 files: [_WebView/style.css, _WebView/index.html]
 ---
@@ -30,4 +30,4 @@ Andre uses this page to track the framework, and the design lane (web design) be
 
 Nothing depends on the look. After restyling, run `_WebView\refresh.cmd` and open `index.html` to check every section, in light and dark. Log the change in `CHANGELOG.md` as `[antigravity]`, set this request to `done`, and move it to `93_AI_REQUESTS/archive/`.
 
-<!-- Resolution (filled in by the addressee): -->
+Resolution (2026-12-14, antigravity): Restyled _WebView/index.html and _WebView/style.css with a dual-theme sidebar layout, lane badge palette, and document viewer, and documented the base design tokens in 04_Design/tokens.md.

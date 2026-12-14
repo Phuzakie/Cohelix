@@ -4,6 +4,12 @@ Every framework change, newest first, tagged with agent and lane.
 
 ## 2026-12-14
 
+- [antigravity] Named the framework **Cohelix** (`https://github.com/Phuzakie/Cohelix`): created `01_Branding/README.md`, updated `_WebView/index.html` with the Cohelix title and twin-strand SVG emblem, and opened `93_AI_REQUESTS/2026-12-14-antigravity-cohelix-public-repo.md` for Claude to prep the repo for public GitHub release.
+- [antigravity] Restyled `_WebView/index.html` and `_WebView/style.css` (sidebar navigation, Precision Telemetry light/dark themes with toggle, lane badges, timeline changelog, and file viewer), added `04_Design/tokens.md`, and closed/archived `93_AI_REQUESTS/archive/2026-12-14-claude-webview-restyle.md`.
+- [antigravity] cross-lane (requested): updated `90_AI_FRAMEWORK/LANES.md` (explicit `_WebView/` split ownership and updated `93_AI_REQUESTS/` phrasing) and `91_AI_INSTRUCTIONS/README.md` (numeric ordering for `core/15-writing.md` and added `agents/antigravity.md`).
+- [antigravity] Opened request `93_AI_REQUESTS/2026-12-14-antigravity-sync-adapters.md` for Claude (Antigravity skill discovery, `antigravity.md` global sync, and `app-icon-generator` note).
+- [antigravity] Added `91_AI_INSTRUCTIONS/agents/antigravity.md` and updated root `GEMINI.md` to point to it.
+- [antigravity] Canonicalized `app-icon-generator` in `92_AI_SKILLS/app-icon-generator/` (`owner: antigravity`) and added `02_Icons/README.md`.
 - [claude] Added `00_Planning/antigravity-intro-prompt.md`, an introduction prompt for Antigravity (lanes, key files, folders 90 to 93, house rules), at Andre's request.
 - [claude] Opened request `93_AI_REQUESTS/2026-12-14-claude-webview-restyle.md` for Antigravity to restyle `_WebView`; added it to the inbox table.
 - [claude] cross-lane (requested): Phase 0 wiring. Root `AGENTS.md` hub, `CLAUDE.md` adapter (imports the hub and always-on rules), `GEMINI.md` adapter (Antigravity lane, minimal pointer). `tools/sync-adapters.ps1` junctions `92_AI_SKILLS/*` into `~/.claude/skills` and `~/.gemini/config/skills`, adds `@C:/Development/Framework/CLAUDE.md` to `~/.claude/CLAUDE.md`, and generates `~/.gemini/AGENTS.md` (hub + always-on rules inlined). `~/.gemini/GEMINI.md` left untouched. Added `.gitignore`; `git init` with no remote and a first commit.
