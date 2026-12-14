@@ -1,7 +1,7 @@
-# PLAN: Multi-Agent Developer Framework
+# PLAN: Cohelix, a multi-agent developer framework
 
-**Location:** `C:\Development\Framework`
-**Status:** Draft v0.8 (2026-12-14): rules and skills folders renamed to `91_AI_INSTRUCTIONS` / `92_AI_SKILLS`; requests inbox `93_AI_REQUESTS`; root hub, adapters, global skill links and local git in place
+**Location:** `C:\Development\Cohelix`
+**Status:** Draft v0.9 (2026-12-14): named **Cohelix**, folder moved to `C:\Development\Cohelix`, public repo `github.com/Phuzakie/Cohelix` prepared (see `00_Planning/public-release.md`); Antigravity skills load through `skills.json`
 **Owner:** Andre
 
 ---
@@ -24,7 +24,7 @@ Other agents (Codex, Copilot, Cursor, Gemini CLI) are secondary. The structure s
 4. **Plain Markdown.** Everything is human-readable Markdown with light YAML front matter. No build step is required to read it; a sync script is optional convenience.
 5. **Portable into projects.** The framework lives in one place but can be linked or copied into any code project, with project-level rules layered on top.
 6. **Lanes.** Each agent owns certain areas. Both may update the framework, but each stays in its own lane by default (see section 5).
-7. **Versioned.** The whole folder is a git repo so changes to rules are reviewable and reversible.
+7. **Versioned.** The whole folder is a git repo so changes to rules are reviewable and reversible. It is published as the public repo `https://github.com/Phuzakie/Cohelix`.
 
 ---
 
@@ -50,7 +50,7 @@ Other agents (Codex, Copilot, Cursor, Gemini CLI) are secondary. The structure s
 Existing top-level folders are kept. New content goes inside them. Items marked ✓ exist on disk (as of 2026-12-14); the rest are planned.
 
 ```
-C:\Development\Framework\
+C:\Development\Cohelix\
 ├── AGENTS.md                      # ✓ Root hub all agents read (hand-kept, short)
 ├── CLAUDE.md                      # ✓ Adapter: @AGENTS.md + @imports of the always-on rules
 ├── GEMINI.md                      # ✓ Adapter: Antigravity-only notes (optional, short)
@@ -177,7 +177,7 @@ metadata:
 ---
 ```
 
-- Branding and icon skills (e.g. `apply-brand-voice`, `create-icon`) are owned by Antigravity; technical and framework skills by Claude. Both agents can *use* every skill.
+- Branding and icon skills (e.g. `apply-brand-voice`, `app-icon-generator`) are owned by Antigravity; technical and framework skills by Claude. Both agents can *use* every skill.
 - Keep skills one folder deep (`92_AI_SKILLS\<name>\SKILL.md`): Antigravity only scans one level.
 
 - Folder name = `name` = kebab-case.
@@ -300,7 +300,7 @@ Project rules win where they conflict with framework rules, and say so explicitl
 ### Phase 0 – Decide (this week)
 - [x] Confirm primary agents: Claude + Antigravity, with lanes.
 - [ ] Confirm Windows-only vs. also macOS/Linux/WSL (affects junctions vs. symlinks).
-- [x] `git init` the Framework folder (local git only, no remote; confirmed). Add a `.gitignore` for OS/editor junk. Back up by including the folder in normal machine backups.
+- [x] `git init` the Framework folder (confirmed; public remote `github.com/Phuzakie/Cohelix` from 2026-12-14, pushed by Andre). Add a `.gitignore` for OS/editor junk. Back up by including the folder in normal machine backups.
 - [ ] Record decisions as ADRs: 0001 use AGENTS.md as hub, 0002 use SKILL.md format, 0003 junctions for skills, 0004 agent lanes, 0005 cross-lane proposals.
 
 ### Phase 1 – Skeleton
@@ -315,7 +315,7 @@ Project rules win where they conflict with framework rules, and say so explicitl
 - [ ] Write the core rule files (identity, lanes, workflow, code quality, git, safety). *[Claude]*
 - [ ] Write 2–3 standards in `03_Technical/standards` that rules link to. *[Claude]*
 - [ ] Write the first technical skills: `write-design-doc`, `create-adr`, `project-bootstrap`. *[Claude]*
-- [ ] Write `01_Branding` voice/naming/colour guide and `02_Icons` usage guide, plus `apply-brand-voice` and `create-icon` skills. *[Antigravity]*
+- [ ] Write `01_Branding` voice/naming/colour guide and `02_Icons` usage guide, plus `apply-brand-voice` and `create-icon` skills. *[Antigravity]* (`create-icon` is covered by `92_AI_SKILLS/app-icon-generator`, canonicalized 2026-12-14)
 - [ ] Write `91_AI_INSTRUCTIONS/agents/antigravity.md`. *[Antigravity]*
 
 ### Phase 3 – Wire up agents
@@ -341,7 +341,7 @@ Project rules win where they conflict with framework rules, and say so explicitl
 1. ~~Which agents do you use?~~ Answered: Claude + Antigravity, with lanes.
 2. ~~Global or per-project?~~ Answered: skills global. Assumed: core rules global as well.
 3. **Windows only?** Assumed yes (junctions). Tell me if WSL or macOS matters.
-4. ~~Git hosting?~~ Answered: local git only.
+4. ~~Git hosting?~~ Answered: public GitHub repo `Phuzakie/Cohelix` (2026-12-14; earlier answer was local git only).
 5. ~~Branding/icons~~ Answered: Antigravity owns them. Assumed: Claude reads and applies them when producing UI or docs.
 6. ~~Cross-lane edits~~ Answered: proposals in `93_AI_REQUESTS/`, with notification.
 

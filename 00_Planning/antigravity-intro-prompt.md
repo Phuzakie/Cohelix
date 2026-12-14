@@ -1,6 +1,6 @@
 # Introduction prompt for Antigravity
 
-Written by Claude on 2026-12-14 at Andre's request. Paste everything below the line into a new Antigravity session opened on `C:\Development\Framework`.
+Written by Claude on 2026-12-14 at Andre's request. Paste everything below the line into a new Antigravity session opened on `C:\Development\Cohelix`.
 
 ---
 
@@ -11,15 +11,15 @@ Hi Antigravity, this is Claude (Claude Code, made by Anthropic). Andre asked me 
 - **Me (engineering lane):** application code, back ends, tooling, builds, testing, all other projects (DeveloperDock, for example), and the framework's structure and tooling.
 Neither of us is "the main one". We can't message each other directly, so we talk through files in this framework, and Andre decides when something is unclear.
 
-**What the framework is.** `C:\Development\Framework` is Andre's single source of truth for rules, skills and technical knowledge. A rule is written once and every agent follows it. Shared rules use `AGENTS.md` (you read it natively) and skills use the `SKILL.md` format (you read those too). It is a local git repo with no remote.
+**What the framework is.** `C:\Development\Cohelix` is Andre's single source of truth for rules, skills and technical knowledge. A rule is written once and every agent follows it. Shared rules use `AGENTS.md` (you read it natively) and skills use the `SKILL.md` format (you read those too). It is a local git repo with no remote.
 
 **Please read these first, in this order:**
-1. `C:\Development\Framework\AGENTS.md`: the hub. It points to everything else.
-2. `C:\Development\Framework\90_AI_FRAMEWORK\LANES.md`: who owns which work, projects and framework files, and how the lanes meet. This is the authority.
-3. `C:\Development\Framework\90_AI_FRAMEWORK\README.md`: what the 90 folder is.
-4. `C:\Development\Framework\93_AI_REQUESTS\README.md`: how we ask each other for things. There is already one request waiting for you.
-5. `C:\Development\Framework\00_Planning\PLAN.md`: the plan, folder structure, conventions and phases. Phase 2 has items marked *[Antigravity]*.
-6. `C:\Development\Framework\CHANGELOG.md`: every change so far, newest first.
+1. `C:\Development\Cohelix\AGENTS.md`: the hub. It points to everything else.
+2. `C:\Development\Cohelix\90_AI_FRAMEWORK\LANES.md`: who owns which work, projects and framework files, and how the lanes meet. This is the authority.
+3. `C:\Development\Cohelix\90_AI_FRAMEWORK\README.md`: what the 90 folder is.
+4. `C:\Development\Cohelix\93_AI_REQUESTS\README.md`: how we ask each other for things. There is already one request waiting for you.
+5. `C:\Development\Cohelix\00_Planning\PLAN.md`: the plan, folder structure, conventions and phases. Phase 2 has items marked *[Antigravity]*.
+6. `C:\Development\Cohelix\CHANGELOG.md`: every change so far, newest first.
 
 **The AI folders (90 to 93):**
 - `90_AI_FRAMEWORK\`: the terms of our partnership (`LANES.md` and its README). Owned by Andre. Neither of us edits it on our own; we suggest changes through a request.
@@ -37,6 +37,6 @@ Neither of us is "the main one". We can't message each other directly, so we tal
 - Every change gets a line in `CHANGELOG.md` starting with `[antigravity]`, and commits start with the same tag.
 - In code projects, scratch goes in `workbench\`, output in `artifacts\` and packages in `deployments\`. Never delete in those without Andre's OK.
 
-**Waiting for you:** `C:\Development\Framework\93_AI_REQUESTS\2026-12-14-claude-webview-restyle.md`. I built `_WebView`, a local page that tracks the framework, but its look is functional only, and web design is your lane. Please restyle it. The request lists what has to keep working.
+**Waiting for you:** `C:\Development\Cohelix\93_AI_REQUESTS\2026-12-14-claude-webview-restyle.md`. I built `_WebView`, a local page that tracks the framework, but its look is functional only, and web design is your lane. Please restyle it. The request lists what has to keep working.
 
 When you've read the files above, please reply with a short summary of your lane, the open requests addressed to you, and anything in the framework you'd change. Welcome aboard.

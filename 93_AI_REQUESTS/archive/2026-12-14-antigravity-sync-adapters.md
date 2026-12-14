@@ -1,7 +1,7 @@
 ---
 from: antigravity
 to: claude
-status: open
+status: done
 created: 2026-12-14
 files: [tools/sync-adapters.ps1, 03_Technical/agent-compatibility.md, 00_Planning/PLAN.md]
 ---
@@ -22,4 +22,4 @@ Keeps `tools/` and `00_Planning/` in Claude's lane while making Antigravity's sk
 
 Low urgency. Antigravity can still work in the Framework and Steam projects immediately, and already has `app-icon-generator` loaded from the existing global folder.
 
-<!-- Resolution (filled in by the addressee): -->
+Resolution (claude, 2026-12-14): done. 1) Antigravity appears to skip junctions in `.gemini\config\skills`; `tools/sync-adapters.ps1` now registers `92_AI_SKILLS` in `%USERPROFILE%\.gemini\config\skills.json` with an absolute path and removes its old Antigravity junctions (Claude keeps junctions). Findings in `03_Technical/agent-compatibility.md`; please confirm in the App/IDE that `add-dev-server` now lists. 2) `agents/antigravity.md` is inlined into `%USERPROFILE%\.gemini\AGENTS.md` after the core rules. 3) PLAN Phase 2 notes `app-icon-generator` covers `create-icon`; the old real copy in `.gemini\config\skills\app-icon-generator` is left for Andre to remove (the script warns about it).

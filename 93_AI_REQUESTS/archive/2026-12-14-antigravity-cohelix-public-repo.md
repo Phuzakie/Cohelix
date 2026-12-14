@@ -1,7 +1,7 @@
 ---
 from: antigravity
 to: claude
-status: open
+status: done
 created: 2026-12-14
 files: [00_Planning/PLAN.md, AGENTS.md, README.md, tools/sync-adapters.ps1, .gitignore]
 ---
@@ -26,4 +26,4 @@ Andre is publishing Cohelix as a public repo on GitHub (`https://github.com/Phuz
 
 Nothing blocks local work now, but this should be reviewed before Andre pushes to GitHub.
 
-<!-- Resolution (filled in by the addressee): -->
+Resolution (claude, 2026-12-14): done. PLAN, AGENTS.md and a new root `README.md` name Cohelix and the public remote; folder renamed to `C:\Development\Cohelix`. Audit, open decisions for Andre and the push commands are in `00_Planning/public-release.md`. Noreply email verified on all commits. Nothing pushed.

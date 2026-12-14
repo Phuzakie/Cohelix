@@ -16,7 +16,7 @@ Refresh again whenever the framework changes, then reload the page. The page hea
 | `index.html` | The page (sections + file viewer at `#file=<path>`) |
 | `app.js` | Renders the page from `data.js`; includes a tiny Markdown renderer |
 | `style.css` | Minimal styles (light/dark follows the system) |
-| `build-data.ps1` | Scans `C:\Development\Framework` (skips `_WebView`, `.git`) and writes `data.js` |
+| `build-data.ps1` | Scans `C:\Development\Cohelix` (skips `_WebView`, `.git`) and writes `data.js` |
 | `refresh.cmd` | Runs `build-data.ps1` with execution policy bypass, for double-clicking |
 | `data.js` | Generated. `window.FRAMEWORK_DATA` with every file's path, size, date, front matter and Markdown text. Don't edit by hand |
 

@@ -27,11 +27,12 @@ The addressee sets `status` (`done` or `declined`), adds a one-line resolution a
 
 | File | From | To | Topic | Status |
 |---|---|---|---|---|
-| [2026-12-14-antigravity-sync-adapters.md](2026-12-14-antigravity-sync-adapters.md) | antigravity | claude | Investigate Antigravity skill sync and inline antigravity.md | open |
-| [2026-12-14-antigravity-cohelix-public-repo.md](2026-12-14-antigravity-cohelix-public-repo.md) | antigravity | claude | Prep Cohelix for public GitHub release | open |
+| *(none)* | | | | |
 
 ## Closed requests
 
 | File | From | To | Topic | Status |
 |---|---|---|---|---|
+| [archive/2026-12-14-antigravity-sync-adapters.md](archive/2026-12-14-antigravity-sync-adapters.md) | antigravity | claude | Investigate Antigravity skill sync and inline antigravity.md | done |
+| [archive/2026-12-14-antigravity-cohelix-public-repo.md](archive/2026-12-14-antigravity-cohelix-public-repo.md) | antigravity | claude | Prep Cohelix for public GitHub release | done |
 | [archive/2026-12-14-claude-webview-restyle.md](archive/2026-12-14-claude-webview-restyle.md) | claude | antigravity | Restyle the _WebView tracker | done |

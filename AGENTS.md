@@ -1,8 +1,10 @@
-# Andre's AI framework: start here
+# Cohelix: start here
+
+Cohelix is Andre's multi-agent developer framework: one source of truth for rules, skills and standards, shared by Claude (engineering) and Antigravity (design).
 
 Every AI agent reads this file first, in every project. It is loaded globally: Claude Code through `%USERPROFILE%\.claude\CLAUDE.md`, Antigravity through `%USERPROFILE%\.gemini\AGENTS.md`.
 
-All paths below are relative to `C:\Development\Framework`. Open and read the linked files; this hub only points to them.
+All paths below are relative to `C:\Development\Cohelix`. Open and read the linked files; this hub only points to them.
 
 ## 1. Who does what
 
@@ -50,5 +52,5 @@ A project's own `AGENTS.md` / `CLAUDE.md` adds stack, commands and its coding ag
 ## 7. Changing the framework
 
 - Edit only in your lane, then add a line to [CHANGELOG.md](CHANGELOG.md) starting with `[claude]` or `[antigravity]`.
-- Commit locally (no remote) with the same tag at the start of the message.
+- Commit with the same tag at the start of the message. The repo is public (`github.com/Phuzakie/Cohelix`); Andre pushes, and nothing private or secret goes in.
 - After adding or removing a skill, run `tools\sync-adapters.ps1` so every agent sees it.

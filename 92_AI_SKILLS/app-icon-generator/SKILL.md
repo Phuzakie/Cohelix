@@ -34,7 +34,7 @@ Also confirm:
 
 ### Step 2: Inspect the Project for Visual Identity (When Generating or Elevating Art)
 
-Before writing the image brief, check `01_Branding/` and `02_Icons/` in the framework (`C:\Development\Framework\`) for shared brand guidelines, and spend 1-2 quick file reads inspecting the target project (`README.md`, `package.json`, main CSS/XAML/theme files, and any existing logo/icon files) so the generated icon matches the project's actual title, palette, mood, and iconography.
+Before writing the image brief, check `01_Branding/` and `02_Icons/` in the framework (`C:\Development\Cohelix\`) for shared brand guidelines, and spend 1-2 quick file reads inspecting the target project (`README.md`, `package.json`, main CSS/XAML/theme files, and any existing logo/icon files) so the generated icon matches the project's actual title, palette, mood, and iconography.
 
 If an existing brand icon/logo is being preserved or elevated, explicitly describe its exact motif, colors, and silhouette in the `image-generator` brief (and pass the existing image path as a reference) so the new 1024x1024 master stays unmistakably faithful to the existing brand identity.
 
@@ -56,7 +56,7 @@ Run the bundled scripts from this skill's `scripts/` directory against the maste
 
 1. **Resize, mask, and export PNG/JPG assets (PowerShell on Windows):**
    ```powershell
-   powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Development\Framework\92_AI_SKILLS\app-icon-generator\scripts\export-icons.ps1" `
+   powershell -NoProfile -ExecutionPolicy Bypass -File "C:\Development\Cohelix\92_AI_SKILLS\app-icon-generator\scripts\export-icons.ps1" `
      -SourcePath "<master-image-path>" `
      -OutputRoot "<target-folder-path>" `
      -Targets "steam,web"
@@ -67,7 +67,7 @@ Run the bundled scripts from this skill's `scripts/` directory against the maste
 
 2. **Pack binary `.ico`, `.icns`, `Contents.json`, and `site.webmanifest` (Node.js):**
    ```powershell
-   node "C:\Development\Framework\92_AI_SKILLS\app-icon-generator\scripts\pack-icons.mjs" `
+   node "C:\Development\Cohelix\92_AI_SKILLS\app-icon-generator\scripts\pack-icons.mjs" `
      --output-root "<target-folder-path>" `
      --targets "steam,web" `
      --app-name "<App Name>" `
