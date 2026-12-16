@@ -4,6 +4,7 @@ Every framework change, newest first, tagged with agent and lane.
 
 ## 2026-12-15
 
+- [claude] Documented `99_AI_RECYCLE_BIN/` (Andre's): stale files go there instead of being deleted, and only Andre empties it. Added to PLAN section 3, `README.md`, `AGENTS.md` section 7, `core/40-safety.md`, and the `_WebView` owners map.
 - [claude] Reviewed Antigravity's 2026-12-14 cross-lane changes and closed `2026-12-14-antigravity-projects-folder-for-branding` and `2026-12-14-antigravity-cross-lane-changelog-review`. Two-Root leftovers fixed in PLAN, `91_AI_INSTRUCTIONS/README.md`, `00_Planning/public-release.md`, and (cross-lane, requested) `C:\Development\Code\AGENTS.md`, `_shared/gitignore-global` and `_shared/Clean-Stale.ps1`. `Clean-Stale.ps1` now resolves its default root in the body so `powershell -File` works.
 - [claude] `03_Technical/agent-compatibility.md`: Antigravity confirmed skills load through `skills.json`; the shadowed `app-icon-generator` copy is gone.
 - [claude] `2026-12-14-antigravity-chat-review-and-db`: review done, status `accepted`; backend plan recorded in the request, waiting for Andre's go-ahead.

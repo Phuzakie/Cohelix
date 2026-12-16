@@ -117,6 +117,8 @@ C:\Development\Cohelix\
 │   ├── YYYY-MM-DD-<from>-<topic>.md
 │   └── archive\                   # Done and declined requests
 │
+├── 99_AI_RECYCLE_BIN\             # ✓ [Andre] Stale files no agent needs any more; move them here instead of deleting. Andre empties it
+│
 ├── _WebView\                      # ✓ Local HTML tracker of the framework (refresh.cmd rebuilds data.js)
 │
 └── tools\                         # ✓ Sync/generate scripts

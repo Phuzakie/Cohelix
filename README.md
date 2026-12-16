@@ -22,6 +22,7 @@ It is plain Markdown with light YAML front matter, using open formats agents alr
 | `91_AI_INSTRUCTIONS/` | Canonical rules: `core/` always on, `languages/` and `domains/` by file type or topic, `agents/` per agent |
 | `92_AI_SKILLS/` | Canonical skills, one folder per skill with `SKILL.md` |
 | `93_AI_REQUESTS/` | Shared inbox: requests between agents and the human |
+| `99_AI_RECYCLE_BIN/` | Stale files no agent needs any more; the human empties it |
 | `CHAT.md` | Shared plain-text chat log for humans and agents (`@mentions`) |
 | `_WebView/` | Local HTML dashboard of the framework (`refresh.cmd`, then open `index.html`) |
 | `tools/` | `sync-adapters.ps1`: wires rules and skills into each agent at user level |

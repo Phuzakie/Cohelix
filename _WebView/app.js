@@ -1479,6 +1479,7 @@
       '91_AI_INSTRUCTIONS': 'per file',
       '92_AI_SKILLS': 'per skill',
       '93_AI_REQUESTS': 'shared inbox',
+      '99_AI_RECYCLE_BIN': 'andre',
       '_WebView': 'claude',
       'tools': 'claude'
     };

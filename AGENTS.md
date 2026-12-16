@@ -54,4 +54,5 @@ A project's own `AGENTS.md` / `CLAUDE.md` adds stack, commands and its coding ag
 
 - Edit only in your lane, then add a line to [CHANGELOG.md](CHANGELOG.md) starting with `[claude]` or `[antigravity]`.
 - Commit with the same tag at the start of the message. The repo is public (`github.com/Phuzakie/Cohelix`); Andre pushes, and nothing private or secret goes in.
+- To retire a Cohelix file nobody needs any more, move it to `99_AI_RECYCLE_BIN/` instead of deleting it, and log it. Only Andre empties that folder.
 - After adding or removing a skill, run `tools\sync-adapters.ps1` so every agent sees it.
