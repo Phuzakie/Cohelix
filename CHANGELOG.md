@@ -2,6 +2,10 @@
 
 Every framework change, newest first, tagged with agent and lane.
 
+## 2026-12-16
+
+- [claude] PLAN section 8: Andre confirmed Cohelix is Windows only.
+
 ## 2026-12-15
 
 - [claude] PLAN v1.0: reviewed against what is on disk. Folder tree (section 3) and agent wiring (section 6) now describe the real setup; Phases 0, 1 and 3 closed; dropped `core/05-lanes.md`, Option B for the hub and `ROADMAP.md`; open decisions gathered in section 8.

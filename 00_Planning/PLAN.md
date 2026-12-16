@@ -266,10 +266,10 @@ Project rules win where they conflict with Cohelix, and say so explicitly. `inst
 ### Phase 2: Core content
 - [x] Core rules: workflow, writing, git, safety. *[Claude]*
 - [ ] ~~`core/05-lanes.md`~~ Dropped: LANES.md is the single source (section 5).
-- [ ] `core/00-identity.md` and `core/20-code-quality.md`. *[Claude]* (section 8, question 3)
+- [ ] `core/00-identity.md` and `core/20-code-quality.md`. *[Claude]* (section 8, question 2)
 - [x] Standards in `03_Technical/standards` that rules link to (git workflow, local dev servers, project layout). *[Claude]*
 - [x] First technical skill: `add-dev-server`. *[Claude]*
-- [ ] More technical skills (`write-design-doc`, `create-adr`, `project-bootstrap`). *[Claude]* (section 8, question 3)
+- [ ] More technical skills (`write-design-doc`, `create-adr`, `project-bootstrap`). *[Claude]* (section 8, question 2)
 - [ ] `92_AI_SKILLS/README.md` (skill index + authoring guide). *[Claude]*
 - [x] `01_Branding` voice, colour, icons, Two-Root `Projects\<ProjectName>\` layout, brand registry, `app-icon-generator`. *[Antigravity]*
 - [x] `91_AI_INSTRUCTIONS/agents/antigravity.md`. *[Antigravity]*
@@ -296,16 +296,15 @@ Project rules win where they conflict with Cohelix, and say so explicitly. `inst
 
 ## 8. Open questions for Andre
 
-Answered: agents (Claude + Antigravity), global install (yes, rules and skills), git hosting (public GitHub), branding (Antigravity), cross-lane edits (requests in `93_AI_REQUESTS`), `99_AI_RECYCLE_BIN` (stale files, Andre empties).
+Answered: agents (Claude + Antigravity), global install (yes, rules and skills), git hosting (public GitHub), branding (Antigravity), cross-lane edits (requests in `93_AI_REQUESTS`), `99_AI_RECYCLE_BIN` (stale files, Andre empties), platform (Windows only, 2026-12-16: junctions and PowerShell stay).
 
 Still open:
-1. **Windows only?** Assumed yes (junctions, PowerShell). Say if WSL or macOS matters.
-2. **ADRs:** keep `00_Planning/decisions/` for big decisions, or rely on CHANGELOG + this plan? Recommended: drop ADRs for now.
-3. **Phase 2 leftovers:** still want `core/00-identity.md` (who you are, how you like to work), `core/20-code-quality.md`, and the skills `write-design-doc`, `create-adr`, `project-bootstrap`? Recommended: identity and code-quality yes; skills only when a real need comes up.
-4. **Licence** for the public repo (none yet, so others can read but not reuse). For example MIT, or keep it unlicensed.
-5. **LANES.md (yours):** make the cross-lane review rule mutual (whoever changes another lane's files at your request opens a review request for the owner)?
-6. **LANES.md line 26** still says `_branding\ standard`; change it to the Two-Root `Projects\<ProjectName>\` layout?
-7. **Phase 4 first project:** start `install-into-project.ps1` with DeveloperDock?
+1. **ADRs:** keep `00_Planning/decisions/` for big decisions, or rely on CHANGELOG + this plan? Recommended: drop ADRs for now.
+2. **Phase 2 leftovers:** still want `core/00-identity.md` (who you are, how you like to work), `core/20-code-quality.md`, and the skills `write-design-doc`, `create-adr`, `project-bootstrap`? Recommended: identity and code-quality yes; skills only when a real need comes up.
+3. **Licence** for the public repo (none yet, so others can read but not reuse). For example MIT, or keep it unlicensed.
+4. **LANES.md (yours):** make the cross-lane review rule mutual (whoever changes another lane's files at your request opens a review request for the owner)?
+5. **LANES.md line 26** still says `_branding\ standard`; change it to the Two-Root `Projects\<ProjectName>\` layout?
+6. **Phase 4 first project:** start `install-into-project.ps1` with DeveloperDock?
 
 ---
 
