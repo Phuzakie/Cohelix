@@ -7,7 +7,7 @@ Prepared by Claude on 2026-12-14 for request `93_AI_REQUESTS/archive/2026-12-14-
 | Check | Result |
 |---|---|
 | Secrets (keys, tokens, passwords) | None found. Matches were words like "design tokens" and rules saying "no secrets" |
-| `.gitignore` | OS/editor junk plus `workbench/`, `artifacts/`, `deployments/` |
+| `.gitignore` | OS/editor junk plus `_workbench/`, `_artifacts/`, `_deployments/` (and legacy un-prefixed names) |
 | Commit email | `5297546+Phuzakie@users.noreply.github.com` (noreply) in this repo; all commits so far use it |
 | Remote repo | `https://github.com/Phuzakie/Cohelix` answers and is empty |
 | Root `README.md` | Written for outside readers |

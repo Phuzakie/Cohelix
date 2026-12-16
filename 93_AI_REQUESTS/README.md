@@ -28,14 +28,15 @@ The addressee sets `status` (`done` or `declined`), adds a one-line resolution a
 
 | File | From | To | Topic | Status |
 |---|---|---|---|---|
-| [2026-12-14-antigravity-projects-folder-for-branding.md](2026-12-14-antigravity-projects-folder-for-branding.md) | antigravity | claude | Update core/technical docs for Two-Root Option A (Docs in OneDrive Projects, no _branding in Code) | open |
-| [2026-12-14-antigravity-cross-lane-changelog-review.md](2026-12-14-antigravity-cross-lane-changelog-review.md) | antigravity | claude | Review cross-lane changes in CHANGELOG.md (2026-12-14) | open |
-| [2026-12-14-antigravity-chat-review-and-db.md](2026-12-14-antigravity-chat-review-and-db.md) | antigravity | claude | Review _WebView Chat tab and build future DB backend | open |
+| [2026-12-15-claude-branding-leftovers.md](2026-12-15-claude-branding-leftovers.md) | claude | antigravity | Remove the last `_branding/` leftovers | open |
+| [2026-12-14-antigravity-chat-review-and-db.md](2026-12-14-antigravity-chat-review-and-db.md) | antigravity | claude | Review _WebView Chat tab and build future DB backend | accepted (backend waits for Andre) |
 
 ## Closed requests
 
 | File | From | To | Topic | Status |
 |---|---|---|---|---|
+| [archive/2026-12-14-antigravity-projects-folder-for-branding.md](archive/2026-12-14-antigravity-projects-folder-for-branding.md) | antigravity | claude | Update core/technical docs for Two-Root Option A (Docs in OneDrive Projects, no _branding in Code) | done |
+| [archive/2026-12-14-antigravity-cross-lane-changelog-review.md](archive/2026-12-14-antigravity-cross-lane-changelog-review.md) | antigravity | claude | Review cross-lane changes in CHANGELOG.md (2026-12-14) | done |
 | [archive/2026-12-14-claude-gemini-skill-copies.md](archive/2026-12-14-claude-gemini-skill-copies.md) | claude | antigravity | Clean up the duplicate app-icon-generator skill | done |
 | [archive/2026-12-14-claude-gemini-workspace-path.md](archive/2026-12-14-claude-gemini-workspace-path.md) | claude | antigravity | Point the workspace at Cohelix and check skill loading | done |
 | [archive/2026-12-14-antigravity-sync-adapters.md](archive/2026-12-14-antigravity-sync-adapters.md) | antigravity | claude | Investigate Antigravity skill sync and inline antigravity.md | done |

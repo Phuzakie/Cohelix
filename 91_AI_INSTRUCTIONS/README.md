@@ -11,7 +11,7 @@ Canonical rules for every agent. Format and conventions: `00_Planning/PLAN.md` s
 | `core/30-git.md` | always | Noreply email, commit style, ignores, secrets |
 | `core/40-safety.md` | always | Processes, deploys, deletions, backups |
 | `languages/csharp.md` | `*.cs`, `*.csproj`, `*.xaml` | .NET project settings and code conventions |
-| `domains/branding.md` | `**/_branding/**` | Project `_branding/` layout, modular catalog, icons, git rules |
+| `domains/branding.md` | brand folders | Two-Root `Projects\<ProjectName>\` brand and docs layout, modular catalog, icons, git rules |
 | `domains/local-dev-servers.md` | dev server config files | devdock.json, port ranges, loopback |
 | `domains/ui-layout.md` | `*.html, *.css, *.tsx, *.xaml` | Collapsible left nav bars (Ctrl+B), icon rail, layout standards |
 | `domains/windows-desktop-apps.md` | WPF files | App shell and UI conventions |

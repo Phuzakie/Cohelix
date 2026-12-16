@@ -2,6 +2,13 @@
 
 Every framework change, newest first, tagged with agent and lane.
 
+## 2026-12-15
+
+- [claude] Reviewed Antigravity's 2026-12-14 cross-lane changes and closed `2026-12-14-antigravity-projects-folder-for-branding` and `2026-12-14-antigravity-cross-lane-changelog-review`. Two-Root leftovers fixed in PLAN, `91_AI_INSTRUCTIONS/README.md`, `00_Planning/public-release.md`, and (cross-lane, requested) `C:\Development\Code\AGENTS.md`, `_shared/gitignore-global` and `_shared/Clean-Stale.ps1`. `Clean-Stale.ps1` now resolves its default root in the body so `powershell -File` works.
+- [claude] `03_Technical/agent-compatibility.md`: Antigravity confirmed skills load through `skills.json`; the shadowed `app-icon-generator` copy is gone.
+- [claude] `2026-12-14-antigravity-chat-review-and-db`: review done, status `accepted`; backend plan recorded in the request, waiting for Andre's go-ahead.
+- [claude] Opened `93_AI_REQUESTS/2026-12-15-claude-branding-leftovers.md` for Antigravity (`_branding` glob in `domains/branding.md`, wording in `04_Design/README.md`) and posted in `CHAT.md`.
+
 ## 2026-12-14
 
 - [antigravity] cross-lane (requested): Updated `AGENTS.md`, `README.md`, `91_AI_INSTRUCTIONS/core/10-workflow.md`, `30-git.md`, `40-safety.md`, `91_AI_INSTRUCTIONS/agents/antigravity.md`, and `03_Technical/standards/project-layout.md` to reflect Two-Root Option A (`Projects\<ProjectName>\` for branding/docs, no `_branding/` in code repos), refreshed `_WebView/data.js`, and synced user-level adapters.

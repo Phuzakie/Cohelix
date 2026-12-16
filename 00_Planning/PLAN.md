@@ -65,7 +65,7 @@ C:\Development\Cohelix\
 │   ├── ROADMAP.md                 # Phase checklist / status
 │   └── decisions\                 # ADRs: 0001-use-agents-md.md, ...
 │
-├── 01_Branding\                   # [AG lane] Brand voice, naming, colours, icons, _branding\ layout
+├── 01_Branding\                   # [AG lane] Brand voice, naming, colours, icons, Two-Root Projects\<ProjectName>\ layout, brand registry
 ├── 03_Technical\                  # [Claude lane] Design docs, architecture standards, stack choices
 │   ├── README.md                  # ✓ Index of 03_Technical
 │   ├── standards\                 # ✓ How things must be done (rules link here)
@@ -314,7 +314,7 @@ Project rules win where they conflict with framework rules, and say so explicitl
 - [ ] Write the core rule files (identity, lanes, workflow, code quality, git, safety). *[Claude]*
 - [ ] Write 2–3 standards in `03_Technical/standards` that rules link to. *[Claude]*
 - [ ] Write the first technical skills: `write-design-doc`, `create-adr`, `project-bootstrap`. *[Claude]*
-- [x] Write `01_Branding` voice/naming/colour guide, icons guide, and per-project `_branding/` layout, plus `app-icon-generator` skill. *[Antigravity]*
+- [x] Write `01_Branding` voice/naming/colour guide, icons guide, and the Two-Root `Projects\<ProjectName>\` brand and docs layout, plus `app-icon-generator` skill. *[Antigravity]*
 - [x] Write `91_AI_INSTRUCTIONS/agents/antigravity.md`. *[Antigravity]*
 
 ### Phase 3 – Wire up agents
