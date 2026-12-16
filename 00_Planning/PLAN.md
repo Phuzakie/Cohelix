@@ -1,7 +1,7 @@
 # PLAN: Cohelix, a multi-agent developer framework
 
 **Location:** `C:\Development\Cohelix`
-**Status:** Draft v0.9 (2026-12-14): named **Cohelix**, folder moved to `C:\Development\Cohelix`, public repo `github.com/Phuzakie/Cohelix` prepared (see `00_Planning/public-release.md`); Antigravity skills load through `skills.json`
+**Status:** v1.0 (2026-12-15): Phases 0 to 3 done; Cohelix is public at `github.com/Phuzakie/Cohelix`; both agents load it globally. Phase 4 (use in real projects) is next. Open decisions in section 8.
 **Owner:** Andre
 
 ---
@@ -41,89 +41,57 @@ Other agents (Codex, Copilot, Cursor, Gemini CLI) are secondary. The structure s
 
 *This table changes often. Re-check it each quarter (see Phase 5) and record changes in `03_Technical/agent-compatibility.md`.*
 
-**Takeaway:** `AGENTS.md` + `SKILL.md` covers both primary agents. Antigravity reads `AGENTS.md` natively; Claude Code needs a one-line `CLAUDE.md` bridge. Skills need linking into two places: `.claude\skills` and `.agents\skills`.
+**Takeaway:** `AGENTS.md` + `SKILL.md` covers both primary agents. Antigravity reads `AGENTS.md` natively; Claude Code needs a one-line `CLAUDE.md` bridge. Skills reach Claude through junctions in `%USERPROFILE%\.claude\skills` and Antigravity through `%USERPROFILE%\.gemini\config\skills.json` (see `03_Technical/agent-compatibility.md`).
 
 ---
 
-## 3. Target folder structure
+## 3. Folder structure
 
-Existing top-level folders are kept. New content goes inside them. Items marked ✓ exist on disk (as of 2026-12-14); the rest are planned.
+Items marked ✓ exist on disk (checked 2026-12-15); the rest are planned. `02_Icons` was merged into `01_Branding` on 2026-12-14.
 
 ```
 C:\Development\Cohelix\
 ├── AGENTS.md                      # ✓ Root hub all agents read (hand-kept, short)
 ├── CLAUDE.md                      # ✓ Adapter: @AGENTS.md + @imports of the always-on rules
-├── GEMINI.md                      # ✓ Adapter: Antigravity-only notes (optional, short)
-├── 90_AI_FRAMEWORK\                # ✓ [Andre] Parameters of the AI partnership
-│   ├── README.md                  # ✓
-│   └── LANES.md                   # ✓ Final agent lanes
+├── GEMINI.md                      # ✓ [AG] Adapter: points to AGENTS.md and agents/antigravity.md
+├── README.md                      # ✓ For humans (public repo landing page)
 ├── CHANGELOG.md                   # ✓ Every framework change, tagged with agent + lane
-├── README.md                      # For humans: what this is, how to use it
+├── CHAT.md                        # ✓ Shared chat log (shown on the _WebView Chat tab)
 │
-├── 00_Planning\                   # [Claude lane]
+├── 00_Planning\                   # [Claude]
 │   ├── PLAN.md                    # ✓ This document
-│   ├── ROADMAP.md                 # Phase checklist / status
-│   └── decisions\                 # ADRs: 0001-use-agents-md.md, ...
+│   └── decisions\                 # ADRs, only if kept (section 8)
 │
-├── 01_Branding\                   # [AG lane] Brand voice, naming, colours, icons, Two-Root Projects\<ProjectName>\ layout, brand registry
-├── 03_Technical\                  # [Claude lane] Design docs, architecture standards, stack choices
-│   ├── README.md                  # ✓ Index of 03_Technical
-│   ├── standards\                 # ✓ How things must be done (rules link here)
-│   │   ├── git-workflow.md        # ✓
-│   │   ├── local-dev-servers.md   # ✓
-│   │   └── project-layout.md      # ✓
-│   ├── patterns\                  # ✓ Reusable how-to solutions, not mandatory
-│   │   ├── editing-config-files.md   # ✓
-│   │   ├── static-file-server.md     # ✓
-│   │   └── windows-processes.md      # ✓
-│   ├── registry\                  # ✓ Shared lookups across all projects
-│   │   └── ports.md               # ✓ Port allocations
-│   ├── projects\                  # ✓ Project-specific material only
-│   │   └── developerdock\         # ✓ overview.md, devdock-json.md
-│   ├── templates\                 # Doc templates (ADR, design doc, proposal, PR description)
-│   └── agent-compatibility.md     # Living version of the table in section 2
+├── 01_Branding\                   # ✓ [AG] Voice, colour, icons, Two-Root Projects\<ProjectName>\ layout, brand registry, brand book PDF, templates
+├── 03_Technical\                  # ✓ [Claude] Standards, patterns, registries, project notes
+│   ├── README.md                  # ✓
+│   ├── agent-compatibility.md     # ✓ How each agent actually loads Cohelix
+│   ├── standards\                 # ✓ git-workflow, local-dev-servers, project-layout
+│   ├── patterns\                  # ✓ editing-config-files, static-file-server, windows-processes
+│   ├── registry\                  # ✓ ports.md
+│   ├── projects\                  # ✓ developerdock\ (overview, devdock-json)
+│   └── templates\                 # Doc templates (design doc, ADR, PR description)
 │
-├── 04_Design\                     # ✓ [AG lane] Graphic + web design standards, UI patterns, layout grids
+├── 04_Design\                     # ✓ [AG] README, layout, tokens
 │
-├── 91_AI_INSTRUCTIONS\            # [Claude lane] CANONICAL rules (single source of truth)
-│   ├── README.md                  # ✓ Index + how rules are written
-│   ├── core\                      # ✓ Always-on rules for every agent, every project
-│   │   ├── 00-identity.md         # Who I am, how I like to work, tone
-│   │   ├── 05-lanes.md            # Agent lanes: who may edit what
-│   │   ├── 10-workflow.md         # ✓ Plan → implement → test → commit discipline
-│   │   ├── 15-writing.md          # ✓ No em-dashes
-│   │   ├── 20-code-quality.md
-│   │   ├── 30-git.md              # ✓
-│   │   └── 40-safety.md           # ✓ What agents must never do without asking
-│   ├── languages\                 # ✓ Scoped rules
-│   │   └── csharp.md              # ✓ (typescript.md, python.md ... as needed)
-│   ├── domains\                   # ✓ Scoped rules
-│   │   ├── local-dev-servers.md   # ✓
-│   │   └── windows-desktop-apps.md   # ✓
-│   └── agents\                    # Agent-specific quirks ONLY (claude.md, antigravity.md)
-│
-├── 92_AI_SKILLS\                  # [owner per skill] CANONICAL skills (Agent Skills format)
+├── 90_AI_FRAMEWORK\               # ✓ [Andre] README, LANES.md (the authority on lanes)
+├── 91_AI_INSTRUCTIONS\            # ✓ Canonical rules
+│   ├── README.md                  # ✓ Index
+│   ├── core\                      # ✓ 10-workflow, 15-writing, 30-git, 40-safety (always on)
+│   ├── languages\                 # ✓ csharp.md (typescript.md, python.md as needed)
+│   ├── domains\                   # ✓ branding [AG], ui-layout [AG], local-dev-servers, windows-desktop-apps
+│   └── agents\                    # ✓ antigravity.md [AG]; claude.md only if Claude needs quirks
+├── 92_AI_SKILLS\                  # ✓ Canonical skills, one folder deep
 │   ├── README.md                  # Skill index + authoring guide
-│   ├── add-dev-server\            # ✓ [claude] SKILL.md
-│   ├── <skill-name>\
-│   │   ├── SKILL.md               # Front matter: name, description; body: steps
-│   │   ├── reference\             # Optional supporting docs
-│   │   └── scripts\               # Optional helper scripts
-│   └── ...
+│   ├── add-dev-server\            # ✓ [claude]
+│   └── app-icon-generator\        # ✓ [antigravity]
+├── 93_AI_REQUESTS\                # ✓ Shared inbox: README (tables + workflow), TEMPLATE, archive\
+├── 99_AI_RECYCLE_BIN\             # ✓ [Andre] Stale files nobody needs; move here instead of deleting. Andre empties it
 │
-├── 93_AI_REQUESTS\                # [shared inbox] Requests between agents and humans (replaces 00_Planning/proposals)
-│   ├── README.md                  # Index of open requests + how to write one
-│   ├── TEMPLATE.md                # Front matter + What/Why/Impact skeleton
-│   ├── YYYY-MM-DD-<from>-<topic>.md
-│   └── archive\                   # Done and declined requests
-│
-├── 99_AI_RECYCLE_BIN\             # ✓ [Andre] Stale files no agent needs any more; move them here instead of deleting. Andre empties it
-│
-├── _WebView\                      # ✓ Local HTML tracker of the framework (refresh.cmd rebuilds data.js)
-│
-└── tools\                         # ✓ Sync/generate scripts
-    ├── sync-adapters.ps1          # ✓ Links skills, user-level CLAUDE.md import, generates ~/.gemini/AGENTS.md
-    └── install-into-project.ps1   # Wires framework into a code repo
+├── _WebView\                      # ✓ Local dashboard (logic: Claude, look: AG); refresh.cmd rebuilds data.js
+└── tools\                         # ✓ [Claude]
+    ├── sync-adapters.ps1          # ✓ Skill junctions (Claude), skills.json (AG), ~/.claude/CLAUDE.md import, generated ~/.gemini/AGENTS.md
+    └── install-into-project.ps1   # Phase 4
 ```
 
 ### What goes where in `03_Technical`
@@ -207,7 +175,7 @@ metadata:
 - **Antigravity: Design.** Icons, branding, graphic design, web design (commercial sites, mostly HTML/CSS). Owns everything under `C:\Development\Code\Steam` fully, including TheCultists. Framework: `01_Branding`, `04_Design`, design `domains` rules, its own agent file and skills.
 - **Claude: Engineering and the framework.** Everything else: app code, back ends, tooling, builds, testing, and the framework's structure. Framework: `00_Planning`, `03_Technical`, root files, `tools`, core/languages rules, non-design domains, its own agent file and skills.
 - **`90_AI_FRAMEWORK`:** owned by Andre; agents propose changes.
-- **Lane rules** (read anything, propose outside your lane, check proposals at session start, Andre overrides, sign changes) are in `90_AI_FRAMEWORK/LANES.md` and will be mirrored as `91_AI_INSTRUCTIONS/core/05-lanes.md`.
+- **Lane rules** (read anything, propose outside your lane, check proposals at session start, Andre overrides, sign changes) are in `90_AI_FRAMEWORK/LANES.md`. They are not copied into a `core/05-lanes.md` rule: the hub points every agent at LANES.md, and a copy would break the single source.
 
 ### Cross-lane proposals and requests (confirmed; inbox moved to `93_AI_REQUESTS` on 2026-12-14)
 
@@ -225,7 +193,7 @@ files: [01_Branding/colours.md]
 Body: **What** (the change, ideally as exact text or a diff), **Why**, and **Impact** (what else depends on it).
 
 **Notify, as far as each channel allows:**
-1. **Andre:** the proposing agent ends its reply with a one-line notice naming the proposal file.
+1. **Andre:** the proposing agent ends its reply with a one-line notice naming the proposal file, and appends a line to `CHAT.md` that `@`s the target.
 2. **The owning agent:** agents can't message each other directly, so the root `AGENTS.md` tells every agent to check `93_AI_REQUESTS/` at the start of a framework session for `status: open` files addressed to it, and mention them before doing other work.
 3. **Index:** `93_AI_REQUESTS/README.md` lists open proposals in a table (from, to, topic, status). The proposer adds a row; the owner updates it.
 
@@ -247,104 +215,97 @@ Each project's own `AGENTS.md` names its coding agent, so the other agent knows 
 
 ### 6.1 The root `AGENTS.md`
 
-`AGENTS.md` is the hub. It is either:
+`AGENTS.md` is hand-written and short (option A). Each agent still gets the full always-on text without following links:
 
-- **Option A (simple, recommended to start):** hand-written, short, and links to each core rule file. Agents follow links reasonably well, and nothing needs generating.
-- **Option B (robust, later):** generated by `tools/sync-adapters.ps1`, which concatenates all `scope: always` rules into one file with a "do not edit, generated" header. This guarantees every agent sees the full text without following links.
-
-Start with A, move to B in Phase 4 once the rule set stabilises.
+- **Claude Code:** the root `CLAUDE.md` `@`-imports `AGENTS.md` and every always-on core rule.
+- **Antigravity:** `sync-adapters.ps1` generates `%USERPROFILE%\.gemini\AGENTS.md` with the hub, the always-on core rules and `agents/antigravity.md` inlined (option B, for Antigravity only).
 
 ### 6.2 Adapters
 
-`CLAUDE.md`:
-```markdown
-@AGENTS.md
+- Root `CLAUDE.md`: `@AGENTS.md` plus `@91_AI_INSTRUCTIONS/core/*.md` imports. Add `@91_AI_INSTRUCTIONS/agents/claude.md` only if Claude ever needs its own quirks file.
+- Root `GEMINI.md` (Antigravity's): points to `AGENTS.md` and `91_AI_INSTRUCTIONS/agents/antigravity.md`.
+- Secondary agents (`.github/copilot-instructions.md`, `.cursor/rules/*.mdc`) get adapters only if Andre starts using them. Codex reads `AGENTS.md` natively.
 
-<!-- Claude-only additions below; keep minimal -->
-@91_AI_INSTRUCTIONS/agents/claude.md
-```
+### 6.3 Global install (done 2026-12-14)
 
-Antigravity reads `AGENTS.md` directly. `GEMINI.md` (optional) holds only AG-specific notes:
-```markdown
-<!-- Antigravity-only additions; shared rules live in AGENTS.md -->
-See 91_AI_INSTRUCTIONS/agents/antigravity.md
-```
+`tools/sync-adapters.ps1` wires everything at user level, so every project gets Cohelix with no per-project setup:
 
-Adapters for secondary agents (`.github/copilot-instructions.md`, `.cursor/rules/*.mdc`) are only created if I start using those tools. Codex reads `AGENTS.md` natively already.
+| Agent | Rules | Skills |
+|---|---|---|
+| Claude Code | `%USERPROFILE%\.claude\CLAUDE.md` imports `<Cohelix>/CLAUDE.md` | Junction per skill in `%USERPROFILE%\.claude\skills\` |
+| Antigravity | Generated `%USERPROFILE%\.gemini\AGENTS.md` (Andre's own `GEMINI.md` untouched) | `%USERPROFILE%\.gemini\config\skills.json` entry for `92_AI_SKILLS` (Antigravity skips junctions) |
 
-### 6.3 Skills
-
-Agents look for skills in their own folders: Claude in `.claude\skills\`, Antigravity in `.agents\skills\` (project) or `~\.gemini\config\skills\` (global). Rather than copying, the sync script creates **directory junctions** (Windows `mklink /J`, no admin rights needed) from each agent's skills folder to `92_AI_SKILLS\<skill>`. Editing the canonical skill updates every agent instantly.
-
-**Skills are installed globally (confirmed).** `sync-adapters.ps1` junctions every `92_AI_SKILLS\<skill>` into:
-- `%USERPROFILE%\.claude\skills\<skill>` (Claude Code)
-- `%USERPROFILE%\.gemini\config\skills\<skill>` (Antigravity)
-
-so every skill is available in every project with no per-project setup. Project repos never copy framework skills; a project may add its own project-only skills in its own `.claude\skills` / `.agents\skills`.
-
-**Core rules go global too (done 2026-12-14):** the user-level `%USERPROFILE%\.claude\CLAUDE.md` imports the framework's `CLAUDE.md` (which imports `AGENTS.md` and the always-on rules), and `sync-adapters.ps1` generates `%USERPROFILE%\.gemini\AGENTS.md` with the hub and always-on rules inlined, since Antigravity doesn't follow links. `%USERPROFILE%\.gemini\GEMINI.md` stays Andre's own file. Together this means core rules and lanes apply everywhere. `install-into-project.ps1` then only creates a project `AGENTS.md` (stack, commands, coding agent) and a `CLAUDE.md` that imports it.
+Run it again after adding a skill or an always-on rule, or after moving the folder. Project repos never copy framework skills; a project may add its own project-only skills.
 
 ### 6.4 Layering in a code project
 
 ```
-Framework core rules  (global, from 91_AI_INSTRUCTIONS/core)
-   + language/domain rules  (picked per project)
-   + project AGENTS.md  (project-specific facts: stack, commands, structure)
+Cohelix core rules  (global, from 91_AI_INSTRUCTIONS/core)
+   + language/domain rules  (picked per file type or topic)
+   + project AGENTS.md  (stack, commands, coding agent, Canonical Brand & Docs Folder)
 ```
 
-Project rules win where they conflict with framework rules, and say so explicitly.
+Project rules win where they conflict with Cohelix, and say so explicitly. `install-into-project.ps1` (Phase 4) will only create the project `AGENTS.md` and a `CLAUDE.md` that imports it.
 
 ---
 
 ## 7. Phases
 
-### Phase 0 – Decide (this week)
-- [x] Confirm primary agents: Claude + Antigravity, with lanes.
-- [ ] Confirm Windows-only vs. also macOS/Linux/WSL (affects junctions vs. symlinks).
-- [x] `git init` the Framework folder (confirmed; public remote `github.com/Phuzakie/Cohelix` from 2026-12-14, pushed by Andre). Add a `.gitignore` for OS/editor junk. Back up by including the folder in normal machine backups.
-- [ ] Record decisions as ADRs: 0001 use AGENTS.md as hub, 0002 use SKILL.md format, 0003 junctions for skills, 0004 agent lanes, 0005 cross-lane proposals.
+### Phase 0: Decide (done)
+- [x] Confirm primary agents: Claude + Antigravity, with lanes (final in `90_AI_FRAMEWORK/LANES.md`).
+- [x] Git repo with `.gitignore`; public at `github.com/Phuzakie/Cohelix`, pushed by Andre.
+- [ ] ~~Confirm Windows-only~~ Moved to section 8.
+- [ ] ~~Record decisions as ADRs~~ Moved to section 8 (CHANGELOG and this plan have recorded every decision so far).
 
-### Phase 1 – Skeleton
-- [ ] Create subfolders from section 3 with a `README.md` in each.
-- [ ] Write `README.md` at root (human guide).
-- [x] `90_AI_FRAMEWORK/LANES.md`, `CHANGELOG.md`, `04_Design/` created.
-- [x] Write root `AGENTS.md` (Option A) and `CLAUDE.md` / `GEMINI.md` adapters.
-- [x] Create `93_AI_REQUESTS/` with `README.md` index and `TEMPLATE.md` (`archive/` is created when the first request closes).
-- [x] Add the "check the requests inbox at session start" instruction to root `AGENTS.md`.
+### Phase 1: Skeleton (done)
+- [x] Top-level folders from section 3, each with a `README.md` except `00_Planning` (this plan is its index) and `92_AI_SKILLS` (README still to write, Phase 2).
+- [x] Root `README.md`, `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `CHANGELOG.md`.
+- [x] `90_AI_FRAMEWORK/LANES.md`, `04_Design/`, `93_AI_REQUESTS/` (README, TEMPLATE, archive), `99_AI_RECYCLE_BIN/`.
+- [x] Inbox check at session start, and the request-to-`CHAT.md` rule, in `AGENTS.md`.
 
-### Phase 2 – Core content
-- [ ] Write the core rule files (identity, lanes, workflow, code quality, git, safety). *[Claude]*
-- [ ] Write 2–3 standards in `03_Technical/standards` that rules link to. *[Claude]*
-- [ ] Write the first technical skills: `write-design-doc`, `create-adr`, `project-bootstrap`. *[Claude]*
-- [x] Write `01_Branding` voice/naming/colour guide, icons guide, and the Two-Root `Projects\<ProjectName>\` brand and docs layout, plus `app-icon-generator` skill. *[Antigravity]*
-- [x] Write `91_AI_INSTRUCTIONS/agents/antigravity.md`. *[Antigravity]*
+### Phase 2: Core content
+- [x] Core rules: workflow, writing, git, safety. *[Claude]*
+- [ ] ~~`core/05-lanes.md`~~ Dropped: LANES.md is the single source (section 5).
+- [ ] `core/00-identity.md` and `core/20-code-quality.md`. *[Claude]* (section 8, question 3)
+- [x] Standards in `03_Technical/standards` that rules link to (git workflow, local dev servers, project layout). *[Claude]*
+- [x] First technical skill: `add-dev-server`. *[Claude]*
+- [ ] More technical skills (`write-design-doc`, `create-adr`, `project-bootstrap`). *[Claude]* (section 8, question 3)
+- [ ] `92_AI_SKILLS/README.md` (skill index + authoring guide). *[Claude]*
+- [x] `01_Branding` voice, colour, icons, Two-Root `Projects\<ProjectName>\` layout, brand registry, `app-icon-generator`. *[Antigravity]*
+- [x] `91_AI_INSTRUCTIONS/agents/antigravity.md`. *[Antigravity]*
 
-### Phase 3 – Wire up agents
-- [x] Write `tools/sync-adapters.ps1` (junction skills into `.claude\skills` and `.gemini\config\skills`; user-level `CLAUDE.md` import; generated `~/.gemini/AGENTS.md`).
-- [ ] Test both agents: open the Framework folder, ask "what rules are you following?" and "list your skills". Record results in `03_Technical/agent-compatibility.md`.
-- [ ] Fix gaps with the smallest possible agent-specific adapter.
+### Phase 3: Wire up agents (done)
+- [x] `tools/sync-adapters.ps1`: Claude skill junctions, Antigravity `skills.json`, user-level `CLAUDE.md` import, generated `~/.gemini/AGENTS.md`.
+- [x] Test both agents. Antigravity confirmed rules and both skills load (2026-12-14); Claude sessions load the Cohelix hub and core rules through `~/.claude/CLAUDE.md` (2026-12-15). Recorded in `03_Technical/agent-compatibility.md`.
+- [x] Fix gaps: Antigravity skipped junctions, so it uses `skills.json`.
 
-### Phase 4 – Use in real projects
-- [ ] Write `tools/install-into-project.ps1`.
-- [ ] Apply to one Claude project and to TheCultists (Antigravity); note friction.
-- [ ] Switch `AGENTS.md` to generated mode (Option B) if link-following proves unreliable.
+### Phase 4: Use in real projects (next)
+- [ ] Write `tools/install-into-project.ps1` (project `AGENTS.md` with stack, commands, coding agent and `Canonical Brand & Docs Folder`, plus a `CLAUDE.md` that imports it).
+- [ ] Apply to one Claude project (DeveloperDock is the obvious first) and to TheCultists (Antigravity); note friction.
+- [ ] Move legacy `workbench/` `artifacts/` `deployments/` folders to the `_` names where projects still use them (DeveloperDock does), only when Andre asks.
 - [ ] Add language/domain rule files as projects need them.
+- [x] ~~Switch `AGENTS.md` to generated mode~~ Not needed: both agents already get the full rule text (section 6.1).
 
-### Phase 5 – Maintain
-- [ ] Quarterly review: re-check agent support table, prune rules that agents ignore or that no longer matter.
-- [ ] When an agent repeats a mistake, add or sharpen a rule (and note it in the rule's history).
-- [ ] Keep a `CHANGELOG.md` at root.
+### Phase 5: Maintain (ongoing)
+- [ ] Quarterly review: re-check the agent table and `agent-compatibility.md`, prune rules agents ignore or no longer need. First one due 2027-03.
+- [ ] When an agent repeats a mistake, add or sharpen a rule.
+- [x] Keep `CHANGELOG.md` (every change, tagged).
+- [ ] Chat backend for `_WebView` (request `2026-12-14-antigravity-chat-review-and-db`), when Andre says go.
 
 ---
 
 ## 8. Open questions for Andre
 
-1. ~~Which agents do you use?~~ Answered: Claude + Antigravity, with lanes.
-2. ~~Global or per-project?~~ Answered: skills global. Assumed: core rules global as well.
-3. **Windows only?** Assumed yes (junctions). Tell me if WSL or macOS matters.
-4. ~~Git hosting?~~ Answered: public GitHub repo `Phuzakie/Cohelix` (2026-12-14; earlier answer was local git only).
-5. ~~Branding/icons~~ Answered: Antigravity owns them. Assumed: Claude reads and applies them when producing UI or docs.
-6. ~~Cross-lane edits~~ Answered: proposals in `93_AI_REQUESTS/`, with notification.
+Answered: agents (Claude + Antigravity), global install (yes, rules and skills), git hosting (public GitHub), branding (Antigravity), cross-lane edits (requests in `93_AI_REQUESTS`), `99_AI_RECYCLE_BIN` (stale files, Andre empties).
+
+Still open:
+1. **Windows only?** Assumed yes (junctions, PowerShell). Say if WSL or macOS matters.
+2. **ADRs:** keep `00_Planning/decisions/` for big decisions, or rely on CHANGELOG + this plan? Recommended: drop ADRs for now.
+3. **Phase 2 leftovers:** still want `core/00-identity.md` (who you are, how you like to work), `core/20-code-quality.md`, and the skills `write-design-doc`, `create-adr`, `project-bootstrap`? Recommended: identity and code-quality yes; skills only when a real need comes up.
+4. **Licence** for the public repo (none yet, so others can read but not reuse). For example MIT, or keep it unlicensed.
+5. **LANES.md (yours):** make the cross-lane review rule mutual (whoever changes another lane's files at your request opens a review request for the owner)?
+6. **LANES.md line 26** still says `_branding\ standard`; change it to the Two-Root `Projects\<ProjectName>\` layout?
+7. **Phase 4 first project:** start `install-into-project.ps1` with DeveloperDock?
 
 ---
 
