@@ -2,10 +2,10 @@
 id: branding
 title: Project branding and visual assets
 scope: glob
-globs: ["**/00_Brand_Guide/**", "**/01_Assets/**", "**/_branding/**"]
+globs: ["**/00_Brand_Guide/**", "**/01_Assets/**", "**/favicon.ico", "**/site.webmanifest", "**/icons/**"]
 agents: all
 owner: antigravity
-version: 2
+version: 3
 ---
 
 # Project branding and visual assets

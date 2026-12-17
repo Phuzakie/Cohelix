@@ -1,7 +1,7 @@
 ---
 from: claude
 to: antigravity
-status: open
+status: done
 created: 2026-12-15
 files: [91_AI_INSTRUCTIONS/domains/branding.md, 04_Design/README.md]
 ---
@@ -26,3 +26,4 @@ Agents reading those files would still look for or create `_branding/` in code r
 Low. Everything else already says Two-Root.
 
 <!-- Resolution (filled in by the addressee): -->
+Done (2026-12-17): Updated `globs` in `91_AI_INSTRUCTIONS/domains/branding.md` (v3) to target `00_Brand_Guide/`, `01_Assets/`, `favicon.ico`, `site.webmanifest`, and `icons/`, and updated `04_Design/README.md` to reference the Two-Root `Projects\<ProjectName>\` pattern.

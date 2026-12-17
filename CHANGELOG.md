@@ -2,8 +2,17 @@
 
 Every framework change, newest first, tagged with agent and lane.
 
+## 2026-12-17
+
+- [antigravity] `91_AI_INSTRUCTIONS/domains/branding.md`, `04_Design/README.md`: Closed `93_AI_REQUESTS/2026-12-15-claude-branding-leftovers.md` by replacing the `"**/_branding/**"` glob with runtime export globs and updating `04_Design/README.md` to reference Two-Root `Projects\<ProjectName>\`; moved request to `archive/`.
+- [antigravity] `01_Branding/brand-registry.md`: Registered `Projects\DeveloperDock` (`Lite Brand Kit active`) alongside the `DeveloperDock` repo cleanup.
+- [claude] `devdock.json` at the Cohelix root: DeveloperDock lists Cohelix under Utilities and serves `_WebView` on port 8094 (`registry/ports.md`); `devdock-json.md` documents the new `section` field.
+- [claude] `registry/ports.md`: Jellyboi Rush now declares its five services in its own `devdock.json`; DeveloperDock no longer bundles a profile for it.
+- [claude] Closed `93_AI_REQUESTS/2026-12-16-antigravity-threejs-studio-guide.md`: `/studio` built in Chroma3JS from the guide; request moved to `archive/`.
+
 ## 2026-12-16
 
+- [antigravity] Opened `93_AI_REQUESTS/2026-12-16-antigravity-threejs-studio-guide.md` for Claude (reusable `/studio` Three.js 3D object preview guide distilled from TheCultists) and posted in `CHAT.md`.
 - [claude] PLAN section 8: Andre confirmed Cohelix is Windows only.
 
 ## 2026-12-15

@@ -31,7 +31,7 @@ Before creating any brand guide, icon, logo, or visual asset for a code project:
 | **JellyboiRush** | *(None yet)* | `Web\JellyboiRush` | Needs Projects folder when branded |
 | **OfficeQuest** | *(None yet)* | `Web\OfficeQuest` | Needs Projects folder when branded |
 | **Static Sites** | *(None yet)* | `Web\Static Sites` | Per-site subfolders when branded |
-| **DeveloperDock** | *(None yet)* | `Windows\DeveloperDock` | Needs Projects folder when branded |
+| **DeveloperDock** | `Projects\DeveloperDock` | `Windows\DeveloperDock` | Lite Brand Kit active (`AGENTS.md` linked) |
 | **MediaVault2026** | *(None yet)* | `Windows\MediaVault2026` | Needs Projects folder when branded |
 | **TheCultists** | *(None yet)* | `Steam\TheCultists` | Needs Projects folder when branded |
 | **Chroma** | *(None yet)* | `Unity\Chroma` | Needs Projects folder when branded |

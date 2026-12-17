@@ -13,6 +13,7 @@ A **profile** lives in DeveloperDock (`profiles/*.json` or added in Settings). A
 | `icon` | required, existing `.ico` | optional | Tile art |
 | `services` | required | required | Ordered; unique ids and ports |
 | `publish` | optional | optional | e.g. `["Cloudflare Pages · my-site (Git integration)"]` |
+| `section` | optional | optional | Apps, Games, Static Sites, Utilities or Wikis; overrides detection, a choice in the app still wins |
 
 ## Service
 

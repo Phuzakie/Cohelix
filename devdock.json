@@ -1,0 +1,15 @@
+{
+  "name": "Cohelix",
+  "section": "Utilities",
+  "services": [
+    {
+      "id": "webview",
+      "name": "WebView",
+      "kind": "Static site",
+      "port": 8094,
+      "url": "http://127.0.0.1:{port}/",
+      "command": { "executable": "{devdock}", "arguments": ["--serve", "{projectFolder}/_WebView", "--port", "{port}"] },
+      "requiredFiles": ["_WebView/index.html", "_WebView/data.js"]
+    }
+  ]
+}

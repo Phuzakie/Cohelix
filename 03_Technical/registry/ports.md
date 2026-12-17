@@ -9,18 +9,18 @@ When you add or move a server, update its `devdock.json`, its tool config, and t
 | Port | Project | Service | Declared in |
 |---|---|---|---|
 | **Game servers 2567–2599** | | | |
-| 2567 | Jellyboi Rush | Game server (Colyseus) | DeveloperDock bundled profile |
+| 2567 | Jellyboi Rush | Game server (Colyseus) | `devdock.json` |
 | **APIs 5000–5099 (HTTPS 7000–7099)** | | | |
-| 5000 | Jellyboi Rush | Account API | DeveloperDock bundled profile |
+| 5000 | Jellyboi Rush | Account API | `devdock.json` |
 | 5001 (https 7001) | TheGoodTimes | API | `Web\TheGoodTimes\devdock.json` |
 | 5002 | Tsunami.Next | API | `Web\Tsunami.Next\devdock.json` |
 | **Front ends 3000–4299** | | | |
-| 4200 | Jellyboi Rush | Website (Angular) | DeveloperDock bundled profile |
-| 4201 | Jellyboi Rush | Dashboard (Angular) | DeveloperDock bundled profile |
+| 4200 | Jellyboi Rush | Website (Angular) | `devdock.json` |
+| 4201 | Jellyboi Rush | Dashboard (Angular) | `devdock.json` |
 | 4202 | TheGoodTimes | Client (Angular) | `Web\TheGoodTimes\devdock.json` |
 | 4203 | Tsunami.Next | Client (Angular) | `Web\Tsunami.Next\devdock.json` |
 | **Vite 5173–5199** | | | |
-| 5173 | Jellyboi Rush | Game client | DeveloperDock bundled profile |
+| 5173 | Jellyboi Rush | Game client | `devdock.json` |
 | 5174 | Chroma3JS | Vite | `Web\Chroma3JS\devdock.json` |
 | 5175 | TheCultists | Vite | `Steam\TheCultists\devdock.json` |
 | **Static sites and docs 8000–8099** | | | |
@@ -39,11 +39,11 @@ When you add or move a server, update its `devdock.json`, its tool config, and t
 | 8091 | Tsunami | Site | Static Sites |
 | 8092 | VillainousWhale.com | Site | Static Sites |
 | 8093 | WowShane.com | Site | Static Sites |
+| 8094 | Cohelix | WebView console (`_WebView`) | `Cohelix\devdock.json` (profile in DeveloperDock Settings) |
 | **Databases (defaults)** | | | |
-| 5432 | Jellyboi Rush | PostgreSQL (prerequisite) | profile `prerequisitePorts` |
+| 5432 | Jellyboi Rush | PostgreSQL (prerequisite) | `devdock.json` `prerequisitePorts` |
 
-Next free: game 2568, API 5003, front end 4204, Vite 5176, static 8094, tools 9000.
+Next free: game 2568, API 5003, front end 4204, Vite 5176, static 8095, tools 9000.
 
 Open items:
-- Jellyboi Rush still uses the bundled profile in DeveloperDock instead of its own `devdock.json`.
 - Unity\Chroma, Unity\Jellyboi Freefall, Windows\MediaVault2026 and Python\MusicLooper have no web server the scan detects, so they don't appear in DeveloperDock yet.
